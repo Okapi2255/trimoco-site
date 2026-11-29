@@ -6,6 +6,13 @@
   "reviewsUrl": "https://search.google.com/local/reviews?placeid=ChIJ__8beJpkwokRkhfKdrDJYuM",
   "reviews": [
     {
+      "author": "Happy",
+      "rating": 5,
+      "text": "You cannot go wrong working with Ackeme and his team at Trimoco. The communication is excellent. They truly listen to you and do their best at executing your plan. I am in love with how my kitchen turned out and I have zero complaints. This was a 10/10 experience!",
+      "publishTime": "2026-11-26T17:00:20.294110375Z",
+      "relativePublishTimeDescription": "in the last week"
+    },
+    {
       "author": "Ryan Ehrlich",
       "rating": 5,
       "text": "Ackeme and his team are great. We have worked with them multiple times. They have installed baseboards, wall moldings and new tile backsplash for us. They communicate well and show up on time.",
@@ -31,13 +38,6 @@
       "rating": 5,
       "text": "Excellent construction work! The team did a fantastic job with the craftsmanship, finishing details, and overall quality. They were professional, punctual, and kept everything clean and organized. Very happy with the results and highly recommend their services!",
       "publishTime": "2026-11-08T22:23:36.461343272Z",
-      "relativePublishTimeDescription": "2 weeks ago"
-    },
-    {
-      "author": "DJ Hothead",
-      "rating": 5,
-      "text": "Great experience with Trimoco Construction.The team was on time, professional, and easy to work with. They did a great job, paid attention to the details, and made sure everything was done right. Really happy with their service and would definitely recommend them.",
-      "publishTime": "2026-11-08T23:07:31.315445651Z",
       "relativePublishTimeDescription": "2 weeks ago"
     }
   ]
