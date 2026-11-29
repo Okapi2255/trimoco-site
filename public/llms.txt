@@ -27,7 +27,6 @@ Trimoco has operated since 2021. Hours are Monday-Saturday, 8:00 AM to 6:00 PM; 
 - [Interior painting](https://www.trimoco.com/services/general-contractor/interior-painting/): Interior painting for Manhattan apartments, co-ops and condos, Hamptons homes, and houses across NYC and Long Island.
 - [Plaster repair and skim coating](https://www.trimoco.com/services/general-contractor/plaster-and-skim-coating/): Plaster crack repair, skim coating, and veneer plaster for pre-war Manhattan apartments, Brooklyn brownstones, and Hamptons homes.
 - [Tile installation](https://www.trimoco.com/services/general-contractor/tile-installation/): Bathroom, shower, kitchen backsplash, and floor tile for Manhattan apartments and NYC homes, including waterproofing.
-- [Roofing](https://www.trimoco.com/services/general-contractor/roofing/): Roof repair and replacement for homes on Long Island and in NYC.
 - [Carpenter](https://www.trimoco.com/services/carpenter/): Custom carpentry, framing, and interior finishing for homes in Manhattan, Brooklyn, Queens, and Long Island.
 - [Custom cabinet installation](https://www.trimoco.com/services/carpenter/custom-cabinet-installation/): Custom cabinet installation for Manhattan apartments, co-ops, and condos.
 - [Trim and molding installation](https://www.trimoco.com/services/carpenter/trim-and-molding-installation/): Trim and molding installation for Manhattan apartments, co-ops, and brownstones.
@@ -54,7 +53,7 @@ Trimoco has operated since 2021. Hours are Monday-Saturday, 8:00 AM to 6:00 PM; 
 - [Brooklyn](https://www.trimoco.com/areas/brooklyn-ny/): Brownstone, row house, and co-op renovations, including kitchens, bathrooms, plaster, trim, and flooring.
 - [Queens](https://www.trimoco.com/areas/queens-ny/): Kitchen, bathroom, and whole-home renovations for Queens houses, co-ops, and condos.
 - [Bronx](https://www.trimoco.com/areas/bronx-ny/): Kitchen, bathroom, plaster, and flooring renovations for Bronx co-ops, condos, and homes.
-- [Long Island and Nassau County](https://www.trimoco.com/areas/long-island-ny/): Lynbrook-based general contracting for Nassau County and Long Island, including kitchens, bathrooms, gut renovations, and roofing.
+- [Long Island and Nassau County](https://www.trimoco.com/areas/long-island-ny/): Lynbrook-based general contracting for Nassau County and Long Island, including kitchens, bathrooms, and gut renovations.
 - [The Hamptons](https://www.trimoco.com/areas/hamptons/): Kitchen, bath, tile, millwork, flooring, and painting for Hamptons second homes and estates, from Westhampton to Montauk.
 - [East Hampton](https://www.trimoco.com/areas/east-hampton/): Kitchen remodels, bathrooms, tile, millwork, flooring, and painting in East Hampton, Amagansett, Springs, and Montauk.
 - [Westhampton and Westhampton Beach](https://www.trimoco.com/areas/westhampton/): Kitchen remodels, bathrooms, tile, trim, flooring, and painting in Westhampton, Westhampton Beach, Quogue, and Remsenburg.
@@ -64,8 +63,8 @@ Trimoco has operated since 2021. Hours are Monday-Saturday, 8:00 AM to 6:00 PM; 
 - [Renovation guides](https://www.trimoco.com/guides/): Hub listing every live Trimoco guide, including kitchen and bathroom remodel costs, NYC gut renovation cost, kitchen and bath permits, electrical panel upgrades, and planning a 2027 Manhattan apartment kitchen.
 - [NYC gut renovation cost](https://www.trimoco.com/guides/nyc-gut-renovation-cost/): 2026 public market averages for NYC apartment gut renovations, including soft costs and co-op board factors.
 - [NYC kitchen and bath permits](https://www.trimoco.com/guides/nyc-bathroom-kitchen-remodel-permits/): When NYC DOB permits are required for kitchen and bath remodels, what counts as cosmetic, and how board approval is separate.
-- [Kitchen remodel cost in Manhattan](https://www.trimoco.com/guides/kitchen-remodel-cost-manhattan/): Published market averages for Manhattan kitchen remodels, with comparisons for Brooklyn, Long Island, and the Hamptons.
-- [Bathroom remodel cost in NYC](https://www.trimoco.com/guides/bathroom-remodel-cost-nyc/): Public market averages for NYC and Long Island bathroom remodels by scope, plus Trimoco project examples.
+- [Kitchen remodel cost in Manhattan](https://www.trimoco.com/guides/kitchen-remodel-cost-manhattan/): Trimoco's typical Manhattan kitchen pricing ($60,000 to $90,000; higher-end jobs run higher; co-op or condo board fees and architect fees are extra), refresh vs gut, and what moves the cost.
+- [Bathroom remodel cost in NYC](https://www.trimoco.com/guides/bathroom-remodel-cost-nyc/): Trimoco's typical Manhattan bathroom pricing ($27,000 to $50,000; higher-end jobs run higher; co-op or condo board fees and architect fees are extra), scope tiers, and what moves the cost.
 - [Electrical panel upgrade cost in Manhattan](https://www.trimoco.com/guides/electrical-panel-upgrade-cost-manhattan/): 2026 market averages for Manhattan apartment panel replacements and service upgrades, with DOB, Con Edison, and co-op board context.
 - [Planning a 2027 Manhattan apartment kitchen](https://www.trimoco.com/guides/manhattan-apartment-kitchen-2027/): How 2027 kitchen trends (concealed appliances, pantry walls, pocket doors, induction set into the counter) fit a Manhattan co-op or condo, with board, 208-volt electrical, and DOB filing context.
 

@@ -19,8 +19,9 @@
           _subject: "New " + source + " lead - trimoco.com",
           _template: "table",
           _captcha: "false",
-          name: a.name || "", phone: a.phone || "", message: a.message || "",
-          consent: a.consent || "", page: location.href, source: source
+          name: a.name || "", phone: a.phone || "", email: a.email || "", message: a.message || "",
+          project_type: a.project_type || "", building_type: a.building_type || "", timeline: a.timeline || "",
+          consent: a.consent || "", sms_consent: a.sms_consent || "no", page: location.href, source: source
         })
       });
       var d = await r.json().catch(function () { return {}; });
