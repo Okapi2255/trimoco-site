@@ -390,6 +390,57 @@ def remove_section_containing(t, marker, page, label):
     return t[:s] + t[e + len('</section>'):]
 
 # ---------------------------------------------------------------- per-file pass
+
+# Owner (2026-11-29, 6:39 PM / 6:40 PM ET): trade photos 1, 2, 9, 10, 13, 14 on the contact sheet are not his jobs.
+# Remove every reference (img, CSS background, figure, card media box); no replacement photos.
+UNOWNED_PHOTOS = ['categories/carpenter.webp', 'categories/electrician.webp',
+                  'services/electrical-panel-upgrade.webp', 'services/electrical-wiring-installation.webp',
+                  'services/kitchen-lighting-installation.webp', 'services/leak-detection-and-repair.webp']
+UNOWNED_RE = r'/images/(?:' + '|'.join(re.escape(x) for x in UNOWNED_PHOTOS) + r')'
+
+def _elem_bounds(t, start):
+    """Return end index of the balanced element whose opening tag starts at `start`."""
+    tag = re.match(r'<(\w+)', t[start:]).group(1)
+    depth = 0
+    for m in re.compile(r'<(/?)' + tag + r'\b[^>]*?(/?)>').finditer(t, start):
+        if m.group(1): depth -= 1
+        elif not m.group(2): depth += 1
+        if depth == 0: return m.end()
+    return -1
+
+def drop_unowned_photos(t, page):
+    n = 0
+    while True:
+        m = re.search(r'<img [^>]*src="' + UNOWNED_RE + r'"[^>]*>', t)
+        b = re.search(r'<div [^>]*style="background-image: url\(\'' + UNOWNED_RE + r'\'\)"[^>]*></div>', t)
+        if b:  # page-header background photo: drop the layer, the dark header stays
+            t = t[:b.start()] + t[b.end():]; n += 1; continue
+        if not m: break
+        i = m.start()
+        # pick the smallest wrapper that exists only to hold this photo
+        cands = []
+        for pat in (r'<a href="/services/[a-z-]+/" class="relative block aspect-\[4/3\]', r'<div class="hidden lg:block relative overflow-hidden rounded-xl aspect-\[3/4\]',
+                    r'<div class="relative aspect-\[16/9\] overflow-hidden shrink-0">', r'<figure class="mb-8 overflow-hidden rounded-xl'):
+            for w in re.finditer(pat, t[max(0, i - 600):i]):
+                cands.append(max(0, i - 600) + w.start())
+        start = max(cands) if cands else None
+        if start is not None:
+            end = _elem_bounds(t, start)
+            if end > i:
+                wrapper = t[start:end]
+                if 'aspect-[3/4]' in wrapper[:200]:  # desktop hero column: make the header single-column
+                    hs = t.rfind('<div class="container-site relative z-10 grid grid-cols-1 lg:grid-cols-[1fr_380px]', 0, start)
+                    t = t[:start] + t[end:]
+                    if hs >= 0: t = t[:hs] + t[hs:].replace('grid grid-cols-1 lg:grid-cols-[1fr_380px] gap-10 lg:gap-14 items-center', 'grid grid-cols-1 gap-10 items-center', 1)
+                else:
+                    t = t[:start] + t[end:]
+                n += 1; continue
+        t = t[:i] + t[m.end():]; n += 1  # bare <img>: drop the tag
+    t2 = re.sub(r'<meta (?:property="og:image"|name="twitter:image") content="[^"]*' + UNOWNED_RE + r'"[^>]*>', '', t)
+    if t2 != t: n += 1; t = t2
+    if n: note(page, f'removed {n} reference(s) to owner-rejected trade photos (no replacement)')
+    return t
+
 def process(f):
     page = rel(f)
     t0 = t = open(f).read()
@@ -532,6 +583,7 @@ def process(f):
         if cnt: note(page, f'lead form: optional email/project/building/timeline fields + separate unchecked SMS consent checkbox ({cnt} form(s))')
     # P2-3 nav: Co-op & Condo first, Interior Designer moved under About in the menu order
     t = fix_nav(t, page)
+    t = drop_unowned_photos(t, page)
     # P2-5 review-request links in footer
     if 'data-review-links' not in t and 'aria-label="Legal navigation"' in t:
         links = (f'<p class="text-[0.8125rem] text-text-footer m-0" data-review-links>Worked with us? Review Trimoco on '

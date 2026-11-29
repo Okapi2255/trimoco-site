@@ -119,6 +119,16 @@ R['roofing_refs'] = rr
 # 9 Terms: New York law, Nassau County venue
 tt = open(PUB + '/terms/index.html').read()
 R['terms_not_ny'] = [] if ('laws of the State of New York' in tt and 'Nassau County, New York' in tt and 'Florida' not in tt) else ['/terms/']
+# 10 owner-rejected trade photos (contact sheet 1, 2, 9, 10, 13, 14): no page may reference them
+UNOWNED = ['categories/carpenter.webp', 'categories/electrician.webp', 'services/electrical-panel-upgrade.webp',
+           'services/electrical-wiring-installation.webp', 'services/kitchen-lighting-installation.webp', 'services/leak-detection-and-repair.webp']
+ur = []
+for f in glob.glob(PUB + '/**/*', recursive=True):
+    if os.path.isfile(f) and f.endswith(('.html', '.txt', '.xml', '.json', '.css', '.js', '.webmanifest')):
+        c = open(f, errors='ignore').read()
+        for u in UNOWNED:
+            if '/images/' + u in c: ur.append((rel(f), u))
+R['unowned_photo_refs'] = ur
 json.dump(R, open(ROOT + '/reports/fix-brief-2026-11-29-checks.json', 'w'), indent=1)
 for k, v in R.items():
     n = len(v) if isinstance(v, (list, dict)) else v
