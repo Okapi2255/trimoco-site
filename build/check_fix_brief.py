@@ -113,7 +113,7 @@ R['trade_photo_claims'] = tc
 # 8 roofing page gone and not referenced; 301 in render.yaml
 rr = [rel(f) for f in glob.glob(PUB + '/**/*', recursive=True) if os.path.isfile(f) and f.endswith(('.html', '.txt', '.xml', '.json')) and '/roofing' in open(f, errors='ignore').read()]
 ry = open(ROOT + '/render.yaml').read()
-if 'source: /services/general-contractor/roofing, destination: /}' not in ry or 'source: /services/general-contractor/roofing/*, destination: /}' not in ry: rr.append('render.yaml: roofing 301 missing')
+if any(f'source: {x}, destination: /services/general-contractor/}}' not in ry for x in ('/services/general-contractor/roofing', '/services/general-contractor/roofing/*', '/roofing', '/roofing/*')): rr.append('render.yaml: roofing 301 to /services/general-contractor/ missing')
 if os.path.exists(PUB + '/services/general-contractor/roofing'): rr.append('roofing page still exists')
 R['roofing_refs'] = rr
 # 9 Terms: New York law, Nassau County venue
@@ -129,6 +129,44 @@ for f in glob.glob(PUB + '/**/*', recursive=True):
         for u in UNOWNED:
             if '/images/' + u in c: ur.append((rel(f), u))
 R['unowned_photo_refs'] = ur
+# 11 owner round 2 (2026-11-29 evening): communities, FAQs, residential+commercial, response time, nav vs noindex, stray labels
+import html as _h, difflib as _dl
+def _faq_schema(t):
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+        if '"FAQPage"' in m.group(1):
+            d = json.loads(m.group(1)); ns = d if isinstance(d, list) else d.get('@graph', [d])
+            for x in ns:
+                if isinstance(x, dict) and x.get('@type') == 'FAQPage': return [q['name'].strip() for q in x['mainEntity']]
+    return []
+SELF = {'/areas/bronx-ny/': ['Bronx'], '/areas/brooklyn-ny/': ['Brooklyn'], '/areas/queens-ny/': ['Queens'], '/areas/manhattan-ny/': ['Manhattan', 'New York'],
+        '/areas/long-island-ny/': ['Long Island'], '/areas/westhampton/': ['Westhampton', 'Westhampton Beach'], '/areas/hamptons/': ['The Hamptons', 'Hamptons'], '/areas/east-hampton/': ['East Hampton']}
+comm, faq, resi, nav = [], [], [], []
+for f in sorted(glob.glob(PUB + '/**/*.html', recursive=True)):
+    t = open(f).read(); pg = '/' + rel(f).replace('index.html', '') if not rel(f).startswith('/') else rel(f).replace('index.html', '')
+    if pg in SELF and 'Communities we serve' in t:
+        i = t.find('Communities we serve'); chips = [x.strip() for x in re.findall(r'rounded-full[^"]*">\s*([^<]+?)\s*</span>', t[i:i + 3000])]
+        for c in chips:
+            if c in SELF[pg] or any(c.startswith(x + ' ') and c != 'East Hampton Village' for x in SELF[pg] if x not in ('East Hampton',)): comm.append((pg, c))
+        if re.search(r'Communities we serve.{0,3000}?href="' + re.escape(pg) + '"', t[i:i + 3000], re.S): comm.append((pg, 'self link'))
+    vis = [_h.unescape(re.sub(r'\s+', ' ', x)).strip() for x in re.findall(r'<div class="faq-item">\s*<button[^>]*>\s*<span>(.*?)</span>', t, re.S)]
+    sch = _faq_schema(t)
+    if vis and vis != sch: faq.append((pg, 'visible != schema'))
+    for q in sch:
+        if re.search(r'Brooklyn and Queens\?|Long Island and Manhattan properties|How far do you travel within|Are you a local general contractor company', q): faq.append((pg, q))
+    for i in range(len(sch)):
+        for j in range(i + 1, len(sch)):
+            if sch[i] == sch[j] or _dl.SequenceMatcher(None, sch[i].lower(), sch[j].lower()).ratio() > 0.9: faq.append((pg, 'near-duplicate: ' + sch[j]))
+    if pg.startswith('/services/') and pg.count('/') == 3:
+        faq += [(pg, q) for q in sch if re.match(r'What areas do you serv', q)]
+    for pat in ('Residential Renovation Specialist', 'for residential homes', 'for residential projects across', 'for residential properties in', 'a residential general contractor', 'business hours', 'professional General Contractor services', 'Common Questions About General Contractor'):
+        if pat in t: resi.append((pg, pat))
+    for slug in ('drain-repair-and-cleaning', 'leak-detection-and-repair', 'fixture-replacement'):
+        if re.search(r'<a href="/services/plumber/' + slug + r'/" class="(?:block px-2 py-2|flex items-center justify-between|group/row flex)', t): nav.append((pg, slug))
+    if pg in ('/', '/projects/') and re.search(r'rounded-full[^"]*">\s*General Contractor\s*</span>', t): resi.append((pg, 'General Contractor chip on project cards'))
+lt = open(PUB + '/llms.txt').read()
+for pat in ('a residential general contractor', 'business hours', 'plumber/drain-repair', 'plumber/leak-detection', 'plumber/fixture-replacement'):
+    if pat in lt: resi.append(('/llms.txt', pat))
+R['communities_circular'] = comm; R['faq_issues'] = faq; R['residential_only_or_stale_copy'] = resi; R['noindexed_in_nav'] = nav
 json.dump(R, open(ROOT + '/reports/fix-brief-2026-11-29-checks.json', 'w'), indent=1)
 for k, v in R.items():
     n = len(v) if isinstance(v, (list, dict)) else v

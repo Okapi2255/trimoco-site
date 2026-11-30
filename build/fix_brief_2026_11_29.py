@@ -6,6 +6,7 @@ import re, json, glob, os, html, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build'))
 import cost_guides_2026_11_29 as cost_guides
+import owner_round2_2026_11_29 as round2
 PUB = ROOT + '/public'
 BASE = 'https://www.trimoco.com'
 GBP = 'https://www.google.com/maps/place/?q=place_id:ChIJ__8beJpkwokRkhfKdrDJYuM'
@@ -603,6 +604,8 @@ def process(f):
         else:
             i = t.rfind('</main>'); t = t[:i] + price_html(PRICE_BLOCK[page][1]) + t[i:]
         note(page, 'Manhattan starting price (owner-provided)')
+    t, r2 = round2.apply(t, page)
+    for g in r2: note(page, g)
     if t != t0:
         open(f, 'w').write(t)
 
@@ -659,12 +662,15 @@ def delete_roofing():
     import shutil
     d = PUB + ROOF
     if os.path.isdir(d): shutil.rmtree(d); note(ROOF + '/', 'roofing page deleted (owner: "Deleted")')
-    ry = ROOT + '/render.yaml'; s = open(ry).read()
-    if 'source: ' + ROOF + ',' not in s:
-        add = (f'      - {{type: redirect, source: {ROOF}/*, destination: /}}\n'
-               f'      - {{type: redirect, source: {ROOF}, destination: /}}\n')
-        anchor = '      - {type: redirect, source: /areas/east-hamptons-ny/*'
-        s = s.replace(anchor, add + anchor, 1); open(ry, 'w').write(s); note('/render.yaml', '301 roofing -> /')
+    # owner 2026-11-29 9:35 PM ET: roofing URLs 301 to the general contractor page (live mechanism: Cloudflare redirect rule)
+    GC = '/services/general-contractor/'
+    ry = ROOT + '/render.yaml'; s = open(ry).read(); s0 = s
+    s = re.sub(r'      - \{type: redirect, source: (?:/roofing|' + re.escape(ROOF) + r')(?:/\*)?, destination: [^}]*\}\n', '', s)
+    add = ''.join(f'      - {{type: redirect, source: {src}, destination: {GC}}}\n'
+                  for src in (ROOF + '/*', ROOF, '/roofing/*', '/roofing'))
+    anchor = '      - {type: redirect, source: /areas/east-hamptons-ny/*'
+    s = s.replace(anchor, add + anchor, 1)
+    if s != s0: open(ry, 'w').write(s); note('/render.yaml', '301 roofing -> ' + GC)
 
 def main():
     delete_roofing()
@@ -691,6 +697,7 @@ def main():
     s = s.replace('all trades from electrical to roofing', 'whole-home gut jobs').replace('gut renovations, and roofing', 'and gut renovations').replace('Responses within 2 hrs', 'Responses within 1 hour')
     s = re.sub(r'\n[^\n]*/services/general-contractor/roofing/[^\n]*', '', s)
     s = cost_guides.fix_llms(s)
+    s = round2.fix_llms(s)
     if s != s0: open(lt, 'w').write(s); note('/llms.txt', 'roofing removed / response time / owner pricing for cost guides')
     json.dump(PROJECTS, open(PUB + '/data/projects.json', 'w'), indent=1, ensure_ascii=False)
     json.dump(LOG, open(ROOT + '/reports/fix-brief-2026-11-29-changes.json', 'w'), indent=1)
