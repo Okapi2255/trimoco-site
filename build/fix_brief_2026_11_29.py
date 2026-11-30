@@ -10,8 +10,8 @@ import owner_round2_2026_11_29 as round2
 PUB = ROOT + '/public'
 BASE = 'https://www.trimoco.com'
 GBP = 'https://www.google.com/maps/place/?q=place_id:ChIJ__8beJpkwokRkhfKdrDJYuM'
-HOUZZ = 'https://www.houzz.com/pro/webuser-908850338'
-HOUZZ_REVIEW = 'https://www.houzz.com/writeReview/cmd=r/n=webuser-908850338'
+HOUZZ = 'https://www.houzz.com/pro/trimoco'
+HOUZZ_REVIEW = 'https://www.houzz.com/writeReview/cmd=r/n=trimoco'
 GOOGLE_REVIEW = 'https://search.google.com/local/writereview?placeid=ChIJ__8beJpkwokRkhfKdrDJYuM'
 REVIEWS_URL = 'https://search.google.com/local/reviews?placeid=ChIJ__8beJpkwokRkhfKdrDJYuM'
 LOG = {}

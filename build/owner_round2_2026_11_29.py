@@ -25,6 +25,9 @@ TEXT = [  # (old, new) literal, applied to every HTML page and llms.txt
     ('We serve homeowners and contractors across Long Island', 'We serve homeowners and businesses across Long Island'),
     ('We serve homeowners and property managers across the New York metro area', 'We serve homeowners, property managers and businesses across the New York metro area'),
     ('We serve homeowners and property owners across the metro area', 'We serve homeowners, property owners and businesses across the metro area'),
+    # owner 2026-11-29 9:55 PM ET: Houzz username is now 'trimoco' (old webuser URL 404s)
+    ('https://www.houzz.com/writeReview/cmd=r/n=' + 'webuser-' + '908850338', 'https://www.houzz.com/writeReview/cmd=r/n=trimoco'),
+    ('https://www.houzz.com/pro/' + 'webuser-' + '908850338', 'https://www.houzz.com/pro/trimoco'),
     ('We respond within 2 business hours', 'We respond within 1 hour'),
     ('We typically respond within two business hours', 'We typically respond within 1 hour'),
     # stray "General Contractor" labels

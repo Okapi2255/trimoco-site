@@ -167,6 +167,9 @@ lt = open(PUB + '/llms.txt').read()
 for pat in ('a residential general contractor', 'business hours', 'plumber/drain-repair', 'plumber/leak-detection', 'plumber/fixture-replacement'):
     if pat in lt: resi.append(('/llms.txt', pat))
 R['communities_circular'] = comm; R['faq_issues'] = faq; R['residential_only_or_stale_copy'] = resi; R['noindexed_in_nav'] = nav
+# 12 Houzz username changed to 'trimoco': nothing may reference the old webuser URL (repo-wide, outside .git)
+_OLD_HZ = 'webuser-' + '908850338'
+R['old_houzz_url'] = [os.path.relpath(os.path.join(r, f), ROOT) for r, ds, fs in os.walk(ROOT) if '/.git' not in r for f in fs if f.endswith(('.html', '.txt', '.xml', '.json', '.py', '.js', '.mjs', '.yaml', '.md')) and _OLD_HZ in open(os.path.join(r, f), errors='ignore').read()]
 json.dump(R, open(ROOT + '/reports/fix-brief-2026-11-29-checks.json', 'w'), indent=1)
 for k, v in R.items():
     n = len(v) if isinstance(v, (list, dict)) else v
