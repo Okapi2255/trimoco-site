@@ -99,6 +99,9 @@ def text_fixes(t, f):
     t = rex(t, r'(>\s*)Free Assessment(\s*</button>)', r'\1Get a Free Estimate\2', 'CTA: floating widget "Free Assessment" -> "Get a Free Estimate"')
     t = rep(t, 'aria-label="Get a free assessment"', 'aria-label="Get a Free Estimate"', 'CTA: widget aria-label')
     t = rep(t, 'Request a Free Estimate', 'Get a Free Estimate', 'CTA: "Request a Free Estimate"')
+    t = rep(t, '>request a free estimate<', '>Get a Free Estimate<', 'CTA: mid-copy contact links')
+    t = rep(t, 'Request a free estimate or contact our team', 'Get a Free Estimate or contact our team', 'CTA: terms list item')
+    t = rep(t, 'or request a free estimate, and we will set up a visit', 'or get a free estimate, and we will set up a visit', 'CTA: area page mid-sentence')
     t = rex(t, r'Get a Free Estimate in (?:East Hampton|Westhampton|the Hamptons)(\s*</button>)', r'Get a Free Estimate\1', 'CTA: area-suffixed buttons')
     t = rep(t, '>Contact Trimoco for an estimate<', '>Get a Free Estimate<', 'CTA: guide link text')
     t = rex(t, r'Free on-site estimate\. No commitment required\.(\s*</h2>\s*<p[^>]*>\s*)', r'Get a Free Estimate\1No commitment required. ', 'CTA headings: "Free on-site estimate. No commitment required."')
@@ -107,7 +110,7 @@ def text_fixes(t, f):
     # ---- 2. response time
     t = rex(t, r'We respond within 1 hour(?=\s*</p>)', RESP, 'Response time: short line expanded')
     t = rep(t, 'Mon–Sat 8:00 AM - 6:00 PM · Responses within 1 hour', RESP, 'Response time: CTA banner line')
-    t = rep(t, 'Request a free estimate. We typically respond within 1 hour.', 'Request a free estimate. ' + RESP + '.', 'Response time: guides CTA')
+    t = rep(t, 'Request a free estimate. We typically respond within 1 hour.', 'Get a Free Estimate. ' + RESP + '.', 'Response time: guides CTA')
     t = rep(t, "This text goes straight to my personal phone. I will make sure to get back to you the second I'm free!",
             "This text goes straight to my personal phone. " + RESP + ".", 'Response time: text widget bubble')
     t = rep(t, "You'll hear back shortly. For urgent matters, call directly.", RESP + ". For urgent matters, call directly.", 'Response time: text widget success message')

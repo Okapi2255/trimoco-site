@@ -108,7 +108,7 @@ PAGES = {
         ('Access and updates','We coordinate access with you or your caretaker and send regular photo updates.')],
   towns_title='East Hampton areas we serve',
   towns=[('East Hampton Village','#towns','The village center and surrounding streets.'),('Amagansett','#towns','Including Amagansett Dunes and Napeague.'),('Springs','#towns','Year-round and second homes.'),('Montauk','#towns','Homes from the village to Ditch Plains.'),('Wainscott','#towns','Between East Hampton and Bridgehampton.'),('Northwest Woods','#towns','Wooded lots near Sag Harbor.')],
-  cta='Planning a kitchen or bathroom remodel in East Hampton? Call (516) 787-1045 or request a free estimate, and we will set up a visit to the house.',
+  cta='Planning a kitchen or bathroom remodel in East Hampton? Call (516) 787-1045 or get a free estimate, and we will set up a visit to the house.',
   faqs=[
    ('Do you work in East Hampton?','Yes. Trimoco LLC takes on kitchen, bathroom and interior renovation projects in East Hampton Village, Amagansett, Springs, Wainscott, Montauk and the rest of the Town of East Hampton.'),
    ('How long does a kitchen remodel in East Hampton take?','It depends on the scope and on lead times for cabinetry and stone. We give you a written schedule with the estimate. For a house you want back for the summer, start planning in the fall.'),
@@ -149,7 +149,7 @@ PAGES = {
         ('Access and updates','We coordinate access with you or your caretaker and send regular photo updates.')],
   towns_title='Westhampton-area communities we serve',
   towns=[('Westhampton Beach','#towns','The village, Main Street area and Dune Road.'),('Westhampton','#towns','The hamlet north of the village.'),('Quogue','#towns','Quogue Village and East Quogue.'),('Remsenburg & Speonk','#towns','West of Westhampton.'),('Hampton Bays','#towns','Including the bay-front areas.')],
-  cta='Planning a remodel in Westhampton or Westhampton Beach? Call (516) 787-1045 or request a free estimate, and we will set up a visit.',
+  cta='Planning a remodel in Westhampton or Westhampton Beach? Call (516) 787-1045 or get a free estimate, and we will set up a visit.',
   faqs=[
    ('Do you work in Westhampton and Westhampton Beach?','Yes. Trimoco LLC takes on kitchen, bathroom and interior renovation projects in Westhampton, Westhampton Beach, Quogue, Remsenburg, Speonk, East Quogue and Hampton Bays.'),
    ('Is Westhampton Beach different from Westhampton for permits?','Yes. Westhampton Beach is an incorporated village with its own building department. Westhampton is a hamlet in the Town of Southampton. We confirm which applies to your address before scheduling.'),
