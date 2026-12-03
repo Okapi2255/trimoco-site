@@ -63,8 +63,12 @@ services:
       - {type: redirect, source: /projects/chelsea-manhattan-window-seat-radiator-cover, destination: /projects/chelsea-manhattan-radiator-cover/}
       - {type: redirect, source: /projects/garage-door-installation/*, destination: /projects/chelsea-manhattan-double-closet-doors/}
       - {type: redirect, source: /projects/garage-door-installation, destination: /projects/chelsea-manhattan-double-closet-doors/}
-      - {type: redirect, source: /projects/modern-kitchen-renovation/*, destination: /projects/hells-kitchen-manhattan-modern-kitchen-renovation/}
-      - {type: redirect, source: /projects/modern-kitchen-renovation, destination: /projects/hells-kitchen-manhattan-modern-kitchen-renovation/}
+      - {type: redirect, source: /projects/modern-kitchen-renovation/*, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
+      - {type: redirect, source: /projects/modern-kitchen-renovation, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
+      - {type: redirect, source: /projects/hells-kitchen-manhattan-modern-kitchen-renovation/*, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
+      - {type: redirect, source: /projects/hells-kitchen-manhattan-modern-kitchen-renovation, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
+      - {type: redirect, source: /projects/chelsea-penny-tile-shower-linear-drain/*, destination: /projects/chelsea-bathroom-and-terrace-renovation/}
+      - {type: redirect, source: /projects/chelsea-penny-tile-shower-linear-drain, destination: /projects/chelsea-bathroom-and-terrace-renovation/}
       - {type: redirect, source: /projects/contemporary-kitchen-renovation-with-custom-cabinetry/*, destination: /projects/upper-west-side-contemporary-kitchen-custom-cabinetry/}
       - {type: redirect, source: /projects/contemporary-kitchen-renovation-with-custom-cabinetry, destination: /projects/upper-west-side-contemporary-kitchen-custom-cabinetry/}
       - {type: redirect, source: /projects/modern-kitchen-renovation-with-custom-cabinetry/*, destination: /projects/lindenhurst-ny-modern-kitchen-custom-cabinetry/}
