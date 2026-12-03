@@ -26,11 +26,11 @@ GROUPS=[
  ('chelsea-manhattan-bathroom-renovation','Chelsea, Manhattan: Bathroom Renovation (Framing and Cement Board)',[2,4]),
  ('chelsea-manhattan-radiator-cover','Chelsea, Manhattan: Custom Radiator Cover and New Window Sill',[22]),
  ('chelsea-manhattan-double-closet-doors','Chelsea, Manhattan: Double Closet Door Installation',[30]),
- ('hells-kitchen-manhattan-modern-kitchen-renovation',"Hell's Kitchen, Manhattan: Modern Kitchen Renovation",[39]),
  ('upper-west-side-contemporary-kitchen-custom-cabinetry','Upper West Side, Manhattan: Contemporary Kitchen with Custom Cabinetry',[44]),
  ('lindenhurst-ny-modern-kitchen-custom-cabinetry','Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry',[47]),
 ]
-used={i for _,_,ids in GROUPS for i in ids}
+RETIRED_PHOTO_IDS={39}  # old Hell's Kitchen photo: page merged into 43rd Street and photo removed; never regenerate
+used={i for _,_,ids in GROUPS for i in ids}|RETIRED_PHOTO_IDS
 def slugify(t): return re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')
 taken={g[0] for g in GROUPS}
 for i,p in enumerate(PH):
@@ -48,21 +48,21 @@ UWS='upper-west-side-west-end-avenue-kitchen-renovation'
 SOHO='soho-manhattan-bathroom-walk-in-shower'; E90='90th-street-manhattan-bathroom-tile-renovation'; AST='astoria-queens-bathroom-renovation'
 CH_A='chelsea-manhattan-kitchen-cabinetry-backsplash'; CH_B='chelsea-manhattan-green-kitchen-cabinetry'; MAN_C='manhattan-blue-kitchen-custom-cabinetry'
 CH_G='chelsea-manhattan-bathroom-renovation'; CH_H='chelsea-manhattan-radiator-cover'; CH_I='chelsea-manhattan-double-closet-doors'
-HK='hells-kitchen-manhattan-modern-kitchen-renovation'; UWS_K='upper-west-side-contemporary-kitchen-custom-cabinetry'; LIN='lindenhurst-ny-modern-kitchen-custom-cabinetry'
+UWS_K='upper-west-side-contemporary-kitchen-custom-cabinetry'; LIN='lindenhurst-ny-modern-kitchen-custom-cabinetry'
 LOC={WV:'West Village, Manhattan',UWS:'Upper West Side, Manhattan',SOHO:'SoHo, Manhattan',E90:'90th Street, Manhattan',AST:'Astoria, Queens',
      CH_A:'Chelsea, Manhattan',CH_B:'Chelsea, Manhattan',MAN_C:'Manhattan, NY',CH_G:'Chelsea, Manhattan',CH_H:'Chelsea, Manhattan',CH_I:'Chelsea, Manhattan',
-     HK:"Hell's Kitchen, Manhattan",UWS_K:'Upper West Side, Manhattan',LIN:'Lindenhurst, NY'}
+     UWS_K:'Upper West Side, Manhattan',LIN:'Lindenhurst, NY'}
 PLACE=dict(LOC); PLACE.update({UWS:'West End Avenue, Upper West Side, Manhattan',SOHO:'Wooster Street, SoHo, Manhattan'})
 LOCALITY={k:('Queens' if k==AST else 'Lindenhurst' if k==LIN else 'New York') for k in LOC}
 WHERE={WV:'in the West Village, Manhattan',UWS:'on West End Avenue, Upper West Side, Manhattan',SOHO:'on Wooster Street in SoHo, Manhattan',E90:'on 90th Street, Manhattan',AST:'in Astoria, Queens',
        CH_A:'in Chelsea, Manhattan',CH_B:'in Chelsea, Manhattan',MAN_C:'in Manhattan',CH_G:'in Chelsea, Manhattan',CH_H:'in Chelsea, Manhattan',CH_I:'in Chelsea, Manhattan',
-       HK:"in Hell's Kitchen, Manhattan",UWS_K:'on the Upper West Side, Manhattan',LIN:'in Lindenhurst, NY'}
+       UWS_K:'on the Upper West Side, Manhattan',LIN:'in Lindenhurst, NY'}
 DESC={WV:'walnut and white kitchen cabinetry, marble slab counters and a marble slab bathroom',UWS:'white cabinetry with glass-front upper doors, black countertops and pendant lights',
       SOHO:'a bathroom with large-format tile, a glass walk-in shower and a freestanding tub, a kitchen with a marble waterfall island, built-in shelving and closets, and light wood floors',
       E90:'ribbed green-gray wall tile, a shower with built-in niches and a marble bench, a hexagon marble floor, and an oak vanity with a framed mirror and sconces',AST:'a white subway-tile bathroom with a penny-tile floor and a walnut vanity, and a beige linear-tile bathroom with a tub and a walnut vanity',
       CH_A:'kitchen cabinetry and a new backsplash',CH_B:'green custom kitchen cabinetry',MAN_C:'blue custom cabinetry and a stone backsplash',
       CH_G:'a finished bathroom with white subway tile, a glass shower and a chrome towel warmer, plus in-progress framing and cement board',CH_H:'a custom radiator cover and a new window sill',
-      CH_I:'white double closet doors with recessed panels',HK:'white cabinets, marble counters and stainless steel appliances',
+      CH_I:'white double closet doors with recessed panels',
       UWS_K:'cream custom cabinetry, white counters, a gas range and brass fixtures',LIN:'white cabinets, a marble island, stainless steel appliances and pendant lights'}
 # accurate alts / titles for photos whose original captions were wrong
 PH[4]['alt']='Shower walls in cement board with a recessed niche opening, during a bathroom renovation'
