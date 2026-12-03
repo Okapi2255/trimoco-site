@@ -4,6 +4,8 @@
    If the send fails, the visitor's email app opens with the details filled in. */
 (function () {
   var TO = "info@trimoco.com";
+  // Exact opt-in wording shown next to the SMS checkbox; stored with every submission as the consent record.
+  var SMS_DISCLOSURE = "Optional: text me about my estimate at the number above. Message and data rates may apply. Reply STOP to opt out. See our Privacy Policy (https://www.trimoco.com/privacy/).";
   var ENDPOINT = "https://formsubmit.co/ajax/" + TO; // TODO(owner): swap for Web3Forms/Formspree key if preferred
   function mailto(a, source) {
     var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\n\n" + (a.message || "") + "\n\n(" + source + ", " + location.href + ")";
@@ -21,7 +23,11 @@
           _captcha: "false",
           name: a.name || "", phone: a.phone || "", email: a.email || "", message: a.message || "",
           project_type: a.project_type || "", building_type: a.building_type || "", timeline: a.timeline || "",
-          consent: a.consent || "", sms_consent: a.sms_consent || "no", page: location.href, source: source
+          terms_consent: a.consent === "yes" ? "yes" : "no",
+          sms_consent: a.sms_consent === "yes" ? "yes" : "no",
+          sms_consent_timestamp: new Date().toISOString(),
+          sms_consent_disclosure: SMS_DISCLOSURE,
+          page: location.href, source: source
         })
       });
       var d = await r.json().catch(function () { return {}; });

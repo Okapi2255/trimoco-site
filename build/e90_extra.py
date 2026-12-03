@@ -89,7 +89,7 @@ def bump_badges(s):
         a, b = max(0, m.start() - 900), min(len(s), m.end() + 900)
         window = s[a:b]
         if (SLUG in window or TITLE in window or 'drive_1xU-S-feI2FXxSj' in window
-                or 'drive_1Tvm49WDFjYHUAz2yF3YPnmSJgtmTXiF0' in window):
+                or '90th-street-shower-gray-tile-dual-showerheads' in window):
             return m.group(0).replace('3 photos', '8 photos', 1)
         return m.group(0)
     s2 = re.sub(r'<span class="proj-badge">3 photos</span>', maybe, s)

@@ -77,8 +77,8 @@ def build_projects():
                     'url': f'/projects/{slug}/', 'description': desc, 'photos': photos})
     return out
 ALT_FIX = {  # project-page alt text did not match the photo (checked visually 2026-11-29)
- 'drive_1G2iJqk5qlgxKjUjJA0NyIUtLrYTq-cys.webp': 'Bedroom with blue-gray painted walls, a white ceiling and a ceiling fan above a patterned rug, West Village, Manhattan',
- 'drive_1BnAykytErp6dgKIf3wB0eBKD2VWoagLJ.webp': 'Empty apartment room with smooth white walls, light wood floors and a row of windows, SoHo, Manhattan',
+ 'west-village-bedroom-blue-gray-walls.webp': 'Bedroom with blue-gray painted walls, a white ceiling and a ceiling fan above a patterned rug, West Village, Manhattan',
+ 'soho-empty-room-white-walls-wood-floor.webp': 'Empty apartment room with smooth white walls, light wood floors and a row of windows, SoHo, Manhattan',
 }
 PROJECTS = build_projects()
 for _p in PROJECTS:
@@ -140,26 +140,26 @@ AREA_SERVED = {  # Service schema areaServed per area page
 }
 
 OG = {  # page -> (photo, headline)
- '/': ('drive_1ibPxpJf1xv09_iKN-uG6bYB4T8qXxlnr.webp', 'Kitchen & Bathroom Renovation, Long Island & NYC'),
- '/services/general-contractor/': ('drive_1IBBjOuqKuI97aVBthc4o7yqXntsrwn8b.webp', 'General Contractor for NYC & Long Island'),
- '/services/carpenter/': ('drive_18JTgD1ryudQ8MqZq1GjTap2wVc_jkOfX.webp', 'Carpentry, Cabinets & Millwork'),
+ '/': ('west-village-kitchen-herringbone-floor.webp', 'Kitchen & Bathroom Renovation, Long Island & NYC'),
+ '/services/general-contractor/': ('upper-west-side-kitchen-cream-cabinets-quartz.webp', 'General Contractor for NYC & Long Island'),
+ '/services/carpenter/': ('chelsea-sage-green-kitchen-cabinets.webp', 'Carpentry, Cabinets & Millwork'),
  '/services/electrician/': ('drive_1ljl2yzHiZW1qX4F5XD9Y--q_eGMN3jSq.webp', 'Electrical Work for Renovations'),
- '/services/plumber/': ('drive_1yEUylQHa_GkPbjrJvaWuNr1IOSzhxsw9.webp', 'Plumbing for Renovations'),
- '/areas/manhattan-ny/': ('drive_1ibPxpJf1xv09_iKN-uG6bYB4T8qXxlnr.webp', 'Manhattan Co-op & Condo Renovations'),
+ '/services/plumber/': ('soho-bathroom-white-tile-glass-shower.webp', 'Plumbing for Renovations'),
+ '/areas/manhattan-ny/': ('west-village-kitchen-herringbone-floor.webp', 'Manhattan Co-op & Condo Renovations'),
  '/areas/brooklyn-ny/': ('drive_1OuMNo5OrZjkSfPs9jxCa3vX2uHsYiez1.webp', 'Renovation Contractor for Brooklyn'),
- '/areas/queens-ny/': ('drive_1tH6ScSpBzv3k16xPLKaJaMGQUXUof8tC.webp', 'Renovation Contractor for Queens'),
- '/areas/bronx-ny/': ('drive_1xU-S-feI2FXxSj_wrQ_BS_J4NaBZMSj7.webp', 'Renovation Contractor for the Bronx'),
- '/areas/long-island-ny/': ('drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp', 'Long Island & Nassau County Renovations'),
+ '/areas/queens-ny/': ('astoria-bathroom-subway-tile-floor-wood-vanity.webp', 'Renovation Contractor for Queens'),
+ '/areas/bronx-ny/': ('90th-street-bathroom-hexagon-accent-wall.webp', 'Renovation Contractor for the Bronx'),
+ '/areas/long-island-ny/': ('lindenhurst-kitchen-white-cabinets-marble-island.webp', 'Long Island & Nassau County Renovations'),
  '/areas/hamptons/': ('drive_1JjgHovbDou6afOqh8Ki9CRiOEZ1WLDE_.webp', 'Hamptons Second-Home Renovations'),
- '/areas/east-hampton/': ('drive_1pyEfOXsVM99v_RoVycR6J7shlVJtAhk8.webp', 'East Hampton Kitchen & Bath Renovation'),
- '/areas/westhampton/': ('drive_16Y3FJWCdKS6BqaK30oLvM1SYrSGZJsMM.webp', 'Westhampton & Westhampton Beach Renovations'),
- '/guides/': ('drive_1IBBjOuqKuI97aVBthc4o7yqXntsrwn8b.webp', 'Renovation Guides for NYC & Long Island'),
- '/guides/bathroom-remodel-cost-nyc/': ('drive_1yEUylQHa_GkPbjrJvaWuNr1IOSzhxsw9.webp', 'Bathroom Remodel Cost in NYC'),
+ '/areas/east-hampton/': ('chelsea-kitchen-gray-cabinets-subway-tile.webp', 'East Hampton Kitchen & Bath Renovation'),
+ '/areas/westhampton/': ('manhattan-blue-kitchen-marble-backsplash-wood-island.webp', 'Westhampton & Westhampton Beach Renovations'),
+ '/guides/': ('upper-west-side-kitchen-cream-cabinets-quartz.webp', 'Renovation Guides for NYC & Long Island'),
+ '/guides/bathroom-remodel-cost-nyc/': ('soho-bathroom-white-tile-glass-shower.webp', 'Bathroom Remodel Cost in NYC'),
  '/guides/electrical-panel-upgrade-cost-manhattan/': ('drive_1OuMNo5OrZjkSfPs9jxCa3vX2uHsYiez1.webp', 'Electrical Panel Upgrade Cost in Manhattan'),
- '/guides/kitchen-remodel-cost-manhattan/': ('drive_1ibPxpJf1xv09_iKN-uG6bYB4T8qXxlnr.webp', 'Kitchen Remodel Cost in Manhattan'),
+ '/guides/kitchen-remodel-cost-manhattan/': ('west-village-kitchen-herringbone-floor.webp', 'Kitchen Remodel Cost in Manhattan'),
  '/guides/manhattan-apartment-kitchen-2027/': ('drive_1ljl2yzHiZW1qX4F5XD9Y--q_eGMN3jSq.webp', '2027 Manhattan Apartment Kitchen Guide'),
- '/guides/nyc-bathroom-kitchen-remodel-permits/': ('drive_1xU-S-feI2FXxSj_wrQ_BS_J4NaBZMSj7.webp', 'NYC Kitchen & Bath Remodel Permits'),
- '/guides/nyc-gut-renovation-cost/': ('drive_1cDKxWhDkbSQDjTTobl8njZEZF3kRupoh.webp', 'NYC Gut Renovation Cost'),
+ '/guides/nyc-bathroom-kitchen-remodel-permits/': ('90th-street-bathroom-hexagon-accent-wall.webp', 'NYC Kitchen & Bath Remodel Permits'),
+ '/guides/nyc-gut-renovation-cost/': ('chelsea-drywall-metal-ceiling-framing.webp', 'NYC Gut Renovation Cost'),
 }
 def og_name(page): return 'og-' + (page.strip('/').replace('/', '-') or 'home') + '.jpg'
 
@@ -676,7 +676,7 @@ def main():
     delete_roofing()
     make_og()
     from PIL import Image
-    im = Image.open(PUB + '/images/projects/drive_1ibPxpJf1xv09_iKN-uG6bYB4T8qXxlnr.webp'); im.save(PUB + '/images/hero-kitchen.webp', quality=82)
+    im = Image.open(PUB + '/images/projects/west-village-kitchen-herringbone-floor.webp'); im.save(PUB + '/images/hero-kitchen.webp', quality=82)
     for f in sorted(glob.glob(PUB + '/**/*.html', recursive=True)):
         process(f)
     # forms.js: send all fields (still FormSubmit -> info@trimoco.com)

@@ -12,7 +12,7 @@ def cs(key,n,title,loc):
 LIND='/projects/lindenhurst-ny-modern-kitchen-custom-cabinetry/'
 LA='Modern kitchen with white cabinets, marble island, stainless steel appliances, and pendant lights, Lindenhurst, NY'
 LB='White shaker kitchen with a quartz island, stainless steel appliances, black hardware, subway tile backsplash and a wood-look tile floor, Lindenhurst, NY'
-lind1=dict(href=LIND,thumb='/images/projects/thumbs/drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp',full='/images/projects/drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp',alt=LA,title='Kitchen with marble island',loc='Lindenhurst, NY',count=2,aria='Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry')
+lind1=dict(href=LIND,thumb='/images/projects/thumbs/lindenhurst-kitchen-white-cabinets-marble-island.webp',full='/images/projects/lindenhurst-kitchen-white-cabinets-marble-island.webp',alt=LA,title='Kitchen with marble island',loc='Lindenhurst, NY',count=2,aria='Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry')
 lind2=dict(lind1,thumb='/images/projects/thumbs/lindenhurst-extra-01-island-kitchen.webp',full='/images/projects/lindenhurst-extra-01-island-kitchen.webp',alt=LB,title='Kitchen island and appliances')
 HB=lambda n:cs('p7',n,'Full basement finish','Hamptons, NY')
 LK=lambda n:cs('p9',n,'White kitchen with waterfall island','Long Island, NY')

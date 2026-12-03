@@ -237,7 +237,7 @@ SERVICES = [
   "title": "Plaster Repair & Skim Coating in Manhattan, NY | Trimoco LLC",
   "desc": "Plaster crack repair, skim coating and veneer plaster for pre-war Manhattan apartments, Brooklyn brownstones and Hamptons homes. Call (516) 787-1045.",
   "lead": "Trimoco LLC repairs cracked and damaged plaster, skim coats walls and ceilings smooth, and installs veneer plaster in Manhattan pre-war apartments, brownstones and homes across NYC, the Hamptons and Long Island.",
-  "img": "/images/projects/drive_1BnAykytErp6dgKIf3wB0eBKD2VWoagLJ-placeholder",
+  "img": "/images/projects/soho-empty-room-white-walls-wood-floor-placeholder",
   "img_alt": "Empty apartment room with smooth white walls, light wood floors and a row of windows",
   "benefits": [
    "Cracks, holes and damaged plaster repaired and blended into the surrounding wall",
