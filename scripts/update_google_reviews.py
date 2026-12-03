@@ -20,7 +20,7 @@ import urllib.request
 from pathlib import Path
 
 PLACE_ID = "ChIJ__8beJpkwokRkhfKdrDJYuM"
-REVIEWS_URL = f"https://search.google.com/local/reviews?placeid={PLACE_ID}"
+REVIEWS_URL = f"https://www.google.com/maps/place/?q=place_id:{PLACE_ID}"
 BUSINESS_ID = "https://www.trimoco.com/#business"
 PLACES_URL = f"https://places.googleapis.com/v1/places/{PLACE_ID}"
 # rating + userRatingCount are Place Details Enterprise; reviews raise the
