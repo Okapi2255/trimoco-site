@@ -59,7 +59,7 @@ WHERE={WV:'in the West Village, Manhattan',UWS:'on West End Avenue, Upper West S
        HK:"in Hell's Kitchen, Manhattan",UWS_K:'on the Upper West Side, Manhattan',LIN:'in Lindenhurst, NY'}
 DESC={WV:'walnut and white kitchen cabinetry, marble slab counters and a marble slab bathroom',UWS:'white cabinetry with glass-front upper doors, black countertops and pendant lights',
       SOHO:'a bathroom with large-format tile, a glass walk-in shower and a freestanding tub, a kitchen with a marble waterfall island, built-in shelving and closets, and light wood floors',
-      E90:'ribbed green-gray wall tile and a shower with built-in niches',AST:'white subway tile, a bathtub with shower and a wood vanity',
+      E90:'ribbed green-gray wall tile, a shower with built-in niches and a marble bench, a hexagon marble floor, and an oak vanity with a framed mirror and sconces',AST:'a white subway-tile bathroom with a penny-tile floor and a walnut vanity, and a beige linear-tile bathroom with a tub and a walnut vanity',
       CH_A:'kitchen cabinetry and a new backsplash',CH_B:'green custom kitchen cabinetry',MAN_C:'blue custom cabinetry and a stone backsplash',
       CH_G:'a finished bathroom with white subway tile, a glass shower and a chrome towel warmer, plus in-progress framing and cement board',CH_H:'a custom radiator cover and a new window sill',
       CH_I:'white double closet doors with recessed panels',HK:'white cabinets, marble counters and stainless steel appliances',

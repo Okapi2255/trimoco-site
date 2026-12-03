@@ -9,9 +9,11 @@
    "drive_1C9TchIvKAxK4sV45MCIjxPut7lUkD3Va.webp",
    "drive_1bZB11YIwZHpL1_zZilMAZgEO9iUfqxjv.webp",
    "drive_1nv8V0xDCMs8TNN68_8TVu-F5hsThR4T6.webp",
+   "wv-extra-01-kitchen-peninsula.webp",
    "drive_1DR40u2MFW5ZTOj12CRSsfcB5lnRFikJ5.webp",
    "drive_1Hi8wiL5GP4-EGpkMJX5vRJqAJ_nBIqb6.webp",
    "drive_1UU3CSOs7f2YGY6AmS-euTKUQqu5Nl4pI.webp",
+   "wv-extra-02-bath-vanity-floor.webp",
    "drive_1QjV9bJ5pkX88FPfjD_IZQV2n77-Fha74.webp",
    "drive_1phTZ-dC6J6n9MCyqTI3bJE82wCSdm3Kh.webp",
    "drive_1XHMw5nUnXKD1cRtRlDqmo69Y4bN3RlWM.webp",
@@ -24,9 +26,11 @@
    "Modern Kitchen Renovation with Mixed Cabinetry",
    "Modern Kitchen Renovation with Mixed Cabinetry",
    "Modern Kitchen Renovation with Custom Cabinetry",
+   "Kitchen Peninsula and Walnut Cabinets",
    "Marble Bathroom Renovation",
    "Luxury Marble Bathroom Vanity Installation",
    "Bathroom Vanity Installation with Custom Lighting",
+   "Bathroom Walnut Vanity and Copper Penny Tile Floor",
    "Modern Kitchen Renovation with Custom Cabinetry",
    "Custom Retail Display Case Installation",
    "Residential Interior Renovation",
@@ -54,13 +58,19 @@
    "drive_1pyEfOXsVM99v_RoVycR6J7shlVJtAhk8.webp",
    "drive_1Wa1DLO09vJR6XJW73DrMgUhsdkpECbY8.webp",
    "drive_1Y2ZviC0LzxnR3u6GixquO1K-xYxYnVfq.webp",
-   "drive_1Jn0TXkF2OfGzjG9cjL8V3oIXnQ3Z8GJq.webp"
+   "drive_1Jn0TXkF2OfGzjG9cjL8V3oIXnQ3Z8GJq.webp",
+   "chelsea-kitchen-extra-01-counter-run.webp",
+   "chelsea-kitchen-extra-02-sink-window.webp",
+   "chelsea-kitchen-extra-03-galley.webp"
   ],
   "orig_titles": [
    "Kitchen Cabinetry and Backsplash Installation",
    "Modern Ceiling and Wall Installation",
    "Kitchen Installation",
-   "Kitchen Renovation with Custom Stained Glass Window"
+   "Kitchen Renovation with Custom Stained Glass Window",
+   "Kitchen Counter Run and Backsplash",
+   "Kitchen Sink and Stained Glass Window",
+   "Galley Kitchen Overview"
   ]
  },
  {
@@ -102,6 +112,8 @@
    "drive_1z1AK7IZVI0o9SpVN9_8xdJOlov4Sk7sj.webp",
    "drive_1r4M5wd9OHo6uCHuT3k6Wfyk8OrCKPCON.webp",
    "drive_15qoLUq1BpNhN-FCVufsbjdhtwKpgS0a8.webp",
+   "soho-extra-01-freestanding-tub.webp",
+   "soho-extra-02-walk-in-shower.webp",
    "drive_17HzGk7URLeSZUNI_RZhvVxdaZUZS2EtT.webp",
    "drive_1b4fLfhePZOQhDZofa7bWJ12Bie-YhF4z.webp",
    "drive_1PrZFeYDKm--aVi5Xc4mLNO0cBghuEusW.webp",
@@ -116,6 +128,8 @@
    "Modern Bathroom Renovation",
    "Master Bathroom Renovation",
    "Modern Bathroom Renovation with Walk-In Shower",
+   "Bathroom Freestanding Tub",
+   "Bathroom Glass Walk-In Shower",
    "Modern Kitchen with Marble Waterfall Island",
    "Custom Drywall and Built-In Shelving Installation",
    "Custom Kitchen Cabinetry Installation",
@@ -131,22 +145,38 @@
   "photos": [
    "drive_1xU-S-feI2FXxSj_wrQ_BS_J4NaBZMSj7.webp",
    "drive_1Tvm49WDFjYHUAz2yF3YPnmSJgtmTXiF0.webp",
-   "drive_15WiTSjvtY0F8W7cHvlRpyvIC4-xCEeka.webp"
+   "drive_15WiTSjvtY0F8W7cHvlRpyvIC4-xCEeka.webp",
+   "e90-extra-01-shower-fixtures.webp",
+   "e90-extra-02-window-niches.webp",
+   "e90-extra-03-marble-bench.webp",
+   "e90-extra-04-oak-vanity.webp",
+   "e90-extra-06-vanity-mirror.webp",
+   "e90-extra-05-niches-during.webp"
   ],
   "orig_titles": [
    "Master Bathroom Tile Renovation",
    "Master Bathroom Shower Installation",
-   "Master Bathroom Renovation with Glass Shower Enclosure"
+   "Master Bathroom Renovation with Glass Shower Enclosure",
+   "Master Bathroom Shower Fixtures",
+   "Master Bathroom Shower Niches and Window",
+   "Master Bathroom Shower Bench",
+   "Master Bathroom Oak Vanity",
+   "Master Bathroom Vanity Mirror and Sconces",
+   "Master Bathroom Niche Tiling in Progress"
   ]
  },
  {
   "slug": "astoria-queens-bathroom-renovation",
   "title": "Astoria, Queens: Complete Bathroom Renovation",
   "photos": [
-   "drive_1tH6ScSpBzv3k16xPLKaJaMGQUXUof8tC.webp"
+   "drive_1tH6ScSpBzv3k16xPLKaJaMGQUXUof8tC.webp",
+   "ast-extra-01-beige-tub.webp",
+   "ast-extra-02-subway-vanity.webp"
   ],
   "orig_titles": [
-   "Complete Bathroom Renovation"
+   "Complete Bathroom Renovation",
+   "Beige Tile Tub and Shower",
+   "White Subway Tile Bathroom Vanity"
   ]
  },
  {
@@ -205,10 +235,12 @@
   "slug": "lindenhurst-ny-modern-kitchen-custom-cabinetry",
   "title": "Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry",
   "photos": [
-   "drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp"
+   "drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp",
+   "lindenhurst-extra-01-island-kitchen.webp"
   ],
   "orig_titles": [
-   "Modern Kitchen Renovation with Custom Cabinetry"
+   "Modern Kitchen Renovation with Custom Cabinetry",
+   "Kitchen Island and Appliances"
   ]
  }
 ]

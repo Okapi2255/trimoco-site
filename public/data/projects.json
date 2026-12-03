@@ -6,7 +6,7 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/west-village-marble-kitchen-bathroom-renovation/",
-  "description": "13 photos of a renovation in the West Village, Manhattan by Trimoco LLC: walnut and white kitchen cabinetry, marble slab counters and a marble slab bathroom.",
+  "description": "15 photos of a renovation in the West Village, Manhattan by Trimoco LLC: walnut and white kitchen cabinetry, marble slab counters and a marble slab bathroom.",
   "photos": [
    {
     "file": "/images/projects/drive_1ibPxpJf1xv09_iKN-uG6bYB4T8qXxlnr.webp",
@@ -39,6 +39,11 @@
     "alt": "Modern kitchen with cream and dark wood cabinetry, marble countertops, and stainless steel appliances, West Village, Manhattan"
    },
    {
+    "file": "/images/projects/wv-extra-01-kitchen-peninsula.webp",
+    "thumb": "/images/projects/thumbs/wv-extra-01-kitchen-peninsula.webp",
+    "alt": "Walnut base cabinets and a marble slab peninsula with two stools and a tall walnut pantry cabinet on a parquet floor, West Village, Manhattan"
+   },
+   {
     "file": "/images/projects/drive_1DR40u2MFW5ZTOj12CRSsfcB5lnRFikJ5.webp",
     "thumb": "/images/projects/thumbs/drive_1DR40u2MFW5ZTOj12CRSsfcB5lnRFikJ5.webp",
     "alt": "Marble bathroom with veined tile walls, vanity, mirror, and modern fixtures, West Village, Manhattan"
@@ -52,6 +57,11 @@
     "file": "/images/projects/drive_1UU3CSOs7f2YGY6AmS-euTKUQqu5Nl4pI.webp",
     "thumb": "/images/projects/thumbs/drive_1UU3CSOs7f2YGY6AmS-euTKUQqu5Nl4pI.webp",
     "alt": "Bathroom vanity with marble countertop, three-bulb lighting fixture, and framed mirror, West Village, Manhattan"
+   },
+   {
+    "file": "/images/projects/wv-extra-02-bath-vanity-floor.webp",
+    "thumb": "/images/projects/thumbs/wv-extra-02-bath-vanity-floor.webp",
+    "alt": "Walnut vanity with a marble slab top and brass fixtures beside a toilet, on a copper penny-tile floor, West Village, Manhattan"
    },
    {
     "file": "/images/projects/drive_1QjV9bJ5pkX88FPfjD_IZQV2n77-Fha74.webp",
@@ -108,7 +118,7 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-kitchen-cabinetry-backsplash/",
-  "description": "4 photos of a renovation in Chelsea, Manhattan by Trimoco LLC: kitchen cabinetry and a new backsplash.",
+  "description": "7 photos of a renovation in Chelsea, Manhattan by Trimoco LLC: kitchen cabinetry and a new backsplash.",
   "photos": [
    {
     "file": "/images/projects/drive_1pyEfOXsVM99v_RoVycR6J7shlVJtAhk8.webp",
@@ -129,6 +139,21 @@
     "file": "/images/projects/drive_1Jn0TXkF2OfGzjG9cjL8V3oIXnQ3Z8GJq.webp",
     "thumb": "/images/projects/thumbs/drive_1Jn0TXkF2OfGzjG9cjL8V3oIXnQ3Z8GJq.webp",
     "alt": "Modern kitchen with stained glass window, gray tile floor, and stainless steel range, Chelsea, Manhattan"
+   },
+   {
+    "file": "/images/projects/chelsea-kitchen-extra-01-counter-run.webp",
+    "thumb": "/images/projects/thumbs/chelsea-kitchen-extra-01-counter-run.webp",
+    "alt": "Light blue-gray shaker cabinets with granite counters, a glazed gray subway tile backsplash and a wall oven, Chelsea, Manhattan"
+   },
+   {
+    "file": "/images/projects/chelsea-kitchen-extra-02-sink-window.webp",
+    "thumb": "/images/projects/thumbs/chelsea-kitchen-extra-02-sink-window.webp",
+    "alt": "Undermount sink, gas range and a stained glass window above a granite counter and gray tile backsplash, Chelsea, Manhattan"
+   },
+   {
+    "file": "/images/projects/chelsea-kitchen-extra-03-galley.webp",
+    "thumb": "/images/projects/thumbs/chelsea-kitchen-extra-03-galley.webp",
+    "alt": "Galley kitchen with a stainless steel refrigerator, light blue-gray cabinets and a stained glass window at the end, Chelsea, Manhattan"
    }
   ]
  },
@@ -196,7 +221,7 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/soho-manhattan-bathroom-walk-in-shower/",
-  "description": "12 photos of a renovation on Wooster Street in SoHo, Manhattan by Trimoco LLC: a bathroom with large-format tile, a glass walk-in shower and a freestanding tub, a kitchen with a marble waterfall island, built-in shelving and closets, and light wood floors.",
+  "description": "14 photos of a renovation on Wooster Street in SoHo, Manhattan by Trimoco LLC: a bathroom with large-format tile, a glass walk-in shower and a freestanding tub, a kitchen with a marble waterfall island, built-in shelving and closets, and light wood floors.",
   "photos": [
    {
     "file": "/images/projects/drive_1yEUylQHa_GkPbjrJvaWuNr1IOSzhxsw9.webp",
@@ -222,6 +247,16 @@
     "file": "/images/projects/drive_15qoLUq1BpNhN-FCVufsbjdhtwKpgS0a8.webp",
     "thumb": "/images/projects/thumbs/drive_15qoLUq1BpNhN-FCVufsbjdhtwKpgS0a8.webp",
     "alt": "Contemporary bathroom with white tile walls, walk-in shower, and frameless glass door, SoHo, Manhattan"
+   },
+   {
+    "file": "/images/projects/soho-extra-01-freestanding-tub.webp",
+    "thumb": "/images/projects/thumbs/soho-extra-01-freestanding-tub.webp",
+    "alt": "Freestanding oval tub with a wall-mounted faucet and a linear drain in large-format beige tile, SoHo, Manhattan"
+   },
+   {
+    "file": "/images/projects/soho-extra-02-walk-in-shower.webp",
+    "thumb": "/images/projects/thumbs/soho-extra-02-walk-in-shower.webp",
+    "alt": "Glass-panel walk-in shower with a handheld sprayer, a built-in niche and a linear drain in large-format beige tile, SoHo, Manhattan"
    },
    {
     "file": "/images/projects/drive_17HzGk7URLeSZUNI_RZhvVxdaZUZS2EtT.webp",
@@ -267,7 +302,7 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/90th-street-manhattan-bathroom-tile-renovation/",
-  "description": "3 photos of a renovation on 90th Street, Manhattan by Trimoco LLC: ribbed green-gray wall tile and a shower with built-in niches.",
+  "description": "9 photos of a renovation on 90th Street, Manhattan by Trimoco LLC: ribbed green-gray wall tile, a shower with built-in niches and a marble bench, a hexagon marble floor, and an oak vanity with a framed mirror and sconces.",
   "photos": [
    {
     "file": "/images/projects/drive_1xU-S-feI2FXxSj_wrQ_BS_J4NaBZMSj7.webp",
@@ -283,6 +318,36 @@
     "file": "/images/projects/drive_15WiTSjvtY0F8W7cHvlRpyvIC4-xCEeka.webp",
     "thumb": "/images/projects/thumbs/drive_15WiTSjvtY0F8W7cHvlRpyvIC4-xCEeka.webp",
     "alt": "Modern bathroom with frameless glass shower, linear tile walls, and marble accents, 90th Street, Manhattan"
+   },
+   {
+    "file": "/images/projects/e90-extra-01-shower-fixtures.webp",
+    "thumb": "/images/projects/thumbs/e90-extra-01-shower-fixtures.webp",
+    "alt": "Chrome rain shower head, handheld sprayer and valve trim on ribbed gray wall tile, with marble-shelf niches, 90th Street, Manhattan"
+   },
+   {
+    "file": "/images/projects/e90-extra-02-window-niches.webp",
+    "thumb": "/images/projects/thumbs/e90-extra-02-window-niches.webp",
+    "alt": "Shower window and three built-in niches with marble shelves in ribbed gray tile, 90th Street, Manhattan"
+   },
+   {
+    "file": "/images/projects/e90-extra-03-marble-bench.webp",
+    "thumb": "/images/projects/thumbs/e90-extra-03-marble-bench.webp",
+    "alt": "Built-in shower bench with a marble slab top and hexagon marble tile face, 90th Street, Manhattan"
+   },
+   {
+    "file": "/images/projects/e90-extra-04-oak-vanity.webp",
+    "thumb": "/images/projects/thumbs/e90-extra-04-oak-vanity.webp",
+    "alt": "Oak fluted vanity with a white counter, sink and chrome faucet, 90th Street, Manhattan"
+   },
+   {
+    "file": "/images/projects/e90-extra-06-vanity-mirror.webp",
+    "thumb": "/images/projects/thumbs/e90-extra-06-vanity-mirror.webp",
+    "alt": "Framed vanity mirror with two glass sconces over an oak vanity and chrome faucet, 90th Street, Manhattan"
+   },
+   {
+    "file": "/images/projects/e90-extra-05-niches-during.webp",
+    "thumb": "/images/projects/thumbs/e90-extra-05-niches-during.webp",
+    "alt": "Shower niches being tiled, with waterproofing still visible, during the bathroom renovation, 90th Street, Manhattan"
    }
   ]
  },
@@ -293,12 +358,22 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential",
   "url": "/projects/astoria-queens-bathroom-renovation/",
-  "description": "1 photo of a renovation in Astoria, Queens by Trimoco LLC: white subway tile, a bathtub with shower and a wood vanity.",
+  "description": "3 photos of a renovation in Astoria, Queens in 2022 by Trimoco LLC: a white subway-tile bathroom with a penny-tile floor and a walnut vanity, and a beige linear-tile bathroom with a tub and a walnut vanity.",
   "photos": [
    {
     "file": "/images/projects/drive_1tH6ScSpBzv3k16xPLKaJaMGQUXUof8tC.webp",
     "thumb": "/images/projects/thumbs/drive_1tH6ScSpBzv3k16xPLKaJaMGQUXUof8tC.webp",
     "alt": "Newly renovated bathroom with white subway tile floor, chrome fixtures, and dark wood vanity, Astoria, Queens"
+   },
+   {
+    "file": "/images/projects/ast-extra-01-beige-tub.webp",
+    "thumb": "/images/projects/thumbs/ast-extra-01-beige-tub.webp",
+    "alt": "Beige linear-tile tub and shower with a chrome valve and a sliver of a walnut vanity, Astoria, Queens"
+   },
+   {
+    "file": "/images/projects/ast-extra-02-subway-vanity.webp",
+    "thumb": "/images/projects/thumbs/ast-extra-02-subway-vanity.webp",
+    "alt": "Walnut vanity with a marble-look counter, medicine cabinet and globe lights in a white subway-tile bathroom with a penny-tile floor, Astoria, Queens"
    }
   ]
  },
@@ -419,12 +494,17 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential",
   "url": "/projects/lindenhurst-ny-modern-kitchen-custom-cabinetry/",
-  "description": "1 photo of a renovation in Lindenhurst, NY by Trimoco LLC: white cabinets, a marble island, stainless steel appliances and pendant lights.",
+  "description": "2 photos of a renovation in Lindenhurst, NY by Trimoco LLC: white cabinets, a marble island, stainless steel appliances and pendant lights.",
   "photos": [
    {
     "file": "/images/projects/drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp",
     "thumb": "/images/projects/thumbs/drive_1iv0mlgPuuI4bkfp6TU2wipEvNB-w-Br2.webp",
     "alt": "Modern kitchen with white cabinets, marble island, stainless steel appliances, and pendant lights, Lindenhurst, NY"
+   },
+   {
+    "file": "/images/projects/lindenhurst-extra-01-island-kitchen.webp",
+    "thumb": "/images/projects/thumbs/lindenhurst-extra-01-island-kitchen.webp",
+    "alt": "White shaker kitchen with a quartz island, stainless steel appliances, black hardware, subway tile backsplash and a wood-look tile floor, Lindenhurst, NY"
    }
   ]
  }
