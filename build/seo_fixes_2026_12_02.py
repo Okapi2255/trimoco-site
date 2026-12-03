@@ -91,8 +91,22 @@ def do_renames():
 
 # =========================================================== text fixes
 RESP = 'We respond within 1 hour, Monday to Saturday, 8:00 AM to 6:00 PM'
+def add_footer_contact(s):
+    """Idempotent: add a Contact link beside Guides in the site footer."""
+    guides = '<li> <a href="/guides/" class="text-[0.9rem] text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">Guides</a> </li>'
+    contact = '<li> <a href="/contact/" class="text-[0.9rem] text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">Contact</a> </li>'
+    old = guides + ' </ul>'
+    new = guides + ' ' + contact + ' </ul>'
+    if 'role="contentinfo"' not in s or old not in s:
+        return s
+    # Only insert when the footer does not already have this Contact link
+    if contact in s:
+        return s
+    return s.replace(old, new, 1)
+
 def text_fixes(t, f):
     rel = '/' + os.path.relpath(f, PUB)
+    t = add_footer_contact(t)
     # ---- 6. one CTA label
     t = rex(t, r'Schedule a Free Inspection(?: in [A-Za-z ,\.]+?)?(\s*</button>)', r'Get a Free Estimate\1', 'CTA: "Schedule a Free Inspection" -> "Get a Free Estimate"')
     t = rex(t, r'(>\s*)Free Inspection(\s*</button>)', r'\1Get a Free Estimate\2', 'CTA: "Free Inspection" -> "Get a Free Estimate"')

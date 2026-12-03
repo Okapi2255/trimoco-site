@@ -442,6 +442,19 @@ def drop_unowned_photos(t, page):
     if n: note(page, f'removed {n} reference(s) to owner-rejected trade photos (no replacement)')
     return t
 
+def add_footer_contact(s):
+    """Idempotent: add a Contact link beside Guides in the site footer."""
+    guides = '<li> <a href="/guides/" class="text-[0.9rem] text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">Guides</a> </li>'
+    contact = '<li> <a href="/contact/" class="text-[0.9rem] text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">Contact</a> </li>'
+    old = guides + ' </ul>'
+    new = guides + ' ' + contact + ' </ul>'
+    if 'role="contentinfo"' not in s or old not in s:
+        return s
+    # Only insert when the footer does not already have this Contact link
+    if contact in s:
+        return s
+    return s.replace(old, new, 1)
+
 def process(f):
     page = rel(f)
     t0 = t = open(f).read()
@@ -606,6 +619,9 @@ def process(f):
         note(page, 'Manhattan starting price (owner-provided)')
     t, r2 = round2.apply(t, page)
     for g in r2: note(page, g)
+    t2 = add_footer_contact(t)
+    if t2 != t:
+        t = t2; note(page, 'footer: Contact link added beside Guides')
     if t != t0:
         open(f, 'w').write(t)
 

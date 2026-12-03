@@ -120,6 +120,19 @@ def guide_section(g,related=()):
 
 EXTRA_LINKS=[('/services/general-contractor/co-op-condo-renovation/','Co-op & Condo Renovation'),('/services/general-contractor/flooring-installation/','Flooring Installation'),('/services/general-contractor/tile-installation/','Tile Installation'),('/services/general-contractor/interior-painting/','Interior Painting'),('/services/general-contractor/plaster-and-skim-coating/','Plaster & Skim Coating'),('/services/carpenter/drywall-and-framing/','Drywall Installation & Repair'),('/services/general-contractor/roofing/','Roofing')]
 
+def add_footer_contact(s):
+    """Idempotent: add a Contact link beside Guides in the site footer."""
+    guides = '<li> <a href="/guides/" class="text-[0.9rem] text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">Guides</a> </li>'
+    contact = '<li> <a href="/contact/" class="text-[0.9rem] text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">Contact</a> </li>'
+    old = guides + ' </ul>'
+    new = guides + ' ' + contact + ' </ul>'
+    if 'role="contentinfo"' not in s or old not in s:
+        return s
+    # Only insert when the footer does not already have this Contact link
+    if contact in s:
+        return s
+    return s.replace(old, new, 1)
+
 def common(s,path):
     url=BASE+'/'+(path+'/' if path else '')
     # CSS inline + fonts
@@ -161,6 +174,7 @@ def common(s,path):
     # footer: license + extra service links
     extra=' · '.join(f'<a href="{u}" class="text-text-footer no-underline transition-colors duration-150 hover:text-accent-light">{n}</a>' for u,n in EXTRA_LINKS)
     s=s.replace('&copy; 2026 Trimoco LLC. All rights reserved.',f'&copy; 2026 Trimoco LLC. All rights reserved. {LICENSE}.</p><p class="text-xs text-text-on-dark-muted mt-2">More services: {extra}',1)
+    s=add_footer_contact(s)
     # JSON-LD business: credential, url
     def upd(m):
         d=json.loads(m.group(1))
