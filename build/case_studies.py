@@ -48,7 +48,7 @@ def page(p,ph,others):
          f'<span class="section-label section-label-dark">Project case study</span><h1 class="text-[clamp(1.75rem,_4vw,_2.75rem)] font-bold text-text-on-dark leading-[1.15] mb-3">{esc(p["title"])}</h1>'
          f'<p class="flex items-center gap-1.5 text-sm text-text-on-dark-muted mb-4">{(PIN+" "+loc_html+" "+year_html+" · ") if p["loc"] else ""}{cnt}</p>'
          f'<p class="text-[1.0625rem] text-text-on-dark leading-[1.65] max-w-[60ch] mb-6">{esc(p["summary"])}</p><div class="flex gap-3 flex-wrap"><button type="button" data-open-quote-modal class="btn-primary py-3 px-6 text-sm">Get a Free Estimate</button><a href="tel:+15167871045" class="btn-ghost py-3 px-5 text-sm">(516) 787-1045</a></div></div></section>')
-    about=('<div class="cs-about"><div><h2>About this project</h2>'+''.join(f'<p>{esc(t)}</p>' for t in p['text'])+'</div><div class="cs-scope"><h2>Work shown</h2><ul>'+''.join(f'<li>{esc(x)}</li>' for x in p['scope'])+'</ul></div></div>')
+    about=('<div class="cs-about"><div><h2>About this project</h2>'+''.join(f'<p>{esc(t)}</p>' for t in p['text'])+'</div><div class="cs-scope"><h2>Scope of Work</h2><ul>'+''.join(f'<li>{esc(x)}</li>' for x in p['scope'])+'</ul></div></div>')
     figs=''
     for k,x in enumerate(ph):
         figs+=(f'<figure class="m-0"><button type="button" class="pg-item" data-lb-index="{k}" aria-label="Enlarge photo {k+1} of {n}: {esc(x["alt"])}"><img src="{x["thumb"]}" srcset="{x["thumb"]} {x["w"]}w, {x["src"]} {x["W"]}w" sizes="(max-width: 640px) 92vw, 380px" alt="{esc(x["alt"])}" width="{x["w"]}" height="{x["h"]}" loading="{"eager" if k==0 else "lazy"}" decoding="async"></button><figcaption class="pg-cap">{esc(x["alt"])}</figcaption></figure>')
