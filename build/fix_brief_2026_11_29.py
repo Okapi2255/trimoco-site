@@ -623,6 +623,9 @@ def process(f):
     t2 = add_footer_contact(t)
     if t2 != t:
         t = t2; note(page, 'footer: Contact link added beside Guides')
+    t2 = apply_image_fixes(t, page)
+    if t2 != t:
+        t = t2; note(page, 'image fixes: taped-window photo removed and/or co-op image updated')
     if page.startswith('/projects/') and page != '/projects/':
         slug = page.strip('/').split('/')[-1]
         if slug in PROJECT_SCOPES:
@@ -727,6 +730,7 @@ def main():
     s = round2.fix_llms(s)
     if s != s0: open(lt, 'w').write(s); note('/llms.txt', 'roofing removed / response time / owner pricing for cost guides')
     json.dump(PROJECTS, open(PUB + '/data/projects.json', 'w'), indent=1, ensure_ascii=False)
+    apply_image_fixes_all()
     json.dump(LOG, open(ROOT + '/reports/fix-brief-2026-11-29-changes.json', 'w'), indent=1)
     print('pages changed:', len([k for k in LOG if k.endswith('/')]))
 

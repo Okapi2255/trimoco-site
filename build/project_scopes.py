@@ -147,7 +147,7 @@ COVER = {
     '90th-street-manhattan-bathroom-tile-renovation': '90th-street-bathroom-glass-shower-linear-tile.webp',
     'astoria-queens-bathroom-renovation': 'astoria-bathroom-subway-tile-floor-wood-vanity.webp',
     'chelsea-manhattan-bathroom-renovation': 'chelsea-bath-finished-01-shower-glass-tile.webp',
-    'chelsea-manhattan-radiator-cover': 'chelsea-custom-radiator-cover-window-sill.webp',
+    # chelsea-manhattan-radiator-cover: only photo removed (taped window); no cover, no grid tile
     'chelsea-manhattan-double-closet-doors': 'chelsea-white-double-closet-doors.webp',
     'lindenhurst-ny-modern-kitchen-custom-cabinetry': 'lindenhurst-kitchen-white-cabinets-marble-island.webp',
 }
@@ -162,7 +162,7 @@ PHOTO_COUNT = {
     '90th-street-manhattan-bathroom-tile-renovation': 9,
     'astoria-queens-bathroom-renovation': 3,
     'chelsea-manhattan-bathroom-renovation': 7,
-    'chelsea-manhattan-radiator-cover': 1,
+    'chelsea-manhattan-radiator-cover': 0,
     'chelsea-manhattan-double-closet-doors': 1,
     'lindenhurst-ny-modern-kitchen-custom-cabinetry': 2,
 }
@@ -232,6 +232,12 @@ def dedupe_projects_index(s):
         if slug in seen:
             continue
         seen.add(slug)
+        # Skip older projects that no longer have a public photo (e.g. the
+        # Chelsea radiator-cover shot with paper and tape on the window).
+        if PHOTO_COUNT.get(slug) == 0 or (slug in COVER and not COVER.get(slug)):
+            continue
+        if 'chelsea-custom-radiator-cover-window-sill.webp' in a:
+            continue
         a = _use_cover_image(a, older_by_slug.get(slug, [a]), slug)
         if slug in PHOTO_COUNT:
             a = _set_badge(a, PHOTO_COUNT[slug])

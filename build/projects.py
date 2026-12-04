@@ -3,6 +3,7 @@ import re, os, json, html, glob, sys
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from project_scopes import apply_scope, SCOPE as PROJECT_SCOPES, dedupe_projects_index
+from fix_images_2026_12_03 import apply_image_fixes, apply_all as apply_image_fixes_all
 ROOT='/workspace/trimoco-site'; SRC=ROOT+'/_orig/mirror'; OUT=ROOT+'/public'; BASE='https://www.trimoco.com'
 esc=lambda t: html.escape(t, quote=True)
 
@@ -26,12 +27,12 @@ GROUPS=[
  ('90th-street-manhattan-bathroom-tile-renovation','90th Street, Manhattan: Master Bathroom Tile Renovation',[9,20,21]),
  ('astoria-queens-bathroom-renovation','Astoria, Queens: Complete Bathroom Renovation',[36]),
  ('chelsea-manhattan-bathroom-renovation','Chelsea, Manhattan: Bathroom Renovation (Framing and Cement Board)',[2,4]),
- ('chelsea-manhattan-radiator-cover','Chelsea, Manhattan: Custom Radiator Cover and New Window Sill',[22]),
+ ('chelsea-manhattan-radiator-cover','Chelsea, Manhattan: Custom Radiator Cover and New Window Sill',[]),  # photo 22 retired (taped window)
  ('chelsea-manhattan-double-closet-doors','Chelsea, Manhattan: Double Closet Door Installation',[30]),
  ('upper-west-side-contemporary-kitchen-custom-cabinetry','Upper West Side, Manhattan: Contemporary Kitchen with Custom Cabinetry',[44]),
  ('lindenhurst-ny-modern-kitchen-custom-cabinetry','Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry',[47]),
 ]
-RETIRED_PHOTO_IDS={39}  # old Hell's Kitchen photo: page merged into 43rd Street and photo removed; never regenerate
+RETIRED_PHOTO_IDS={39, 22}  # 39: Hell's Kitchen photo merged into 43rd Street; 22: owner 2026-12-03, photo with brown paper and blue tape on the window (file kept, never shown)
 used={i for _,_,ids in GROUPS for i in ids}|RETIRED_PHOTO_IDS
 def slugify(t): return re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')
 taken={g[0] for g in GROUPS}
@@ -154,7 +155,7 @@ def apply_chelsea_bath_finished(s, title):
     desc=CH_BATH_DESC
     s=re.sub(r'(Chelsea, Manhattan · )2 photos', r'\g<1>5 finished photos, 1 video, and 2 in-progress photos', s, count=1)
     s=s.replace(
-        "Photos from this Trimoco LLC project. Tap any photo to enlarge it, then swipe or use the arrow keys to browse.",
+          f'<p class="text-[1.0625rem] text-text-on-dark leading-[1.65] max-w-[60ch] mb-6">{esc(desc) if n==0 else "Photos from this Trimoco LLC project. Tap any photo to enlarge it, then swipe or use the arrow keys to browse."}</p>'
         "A walkthrough video and photos of the finished bathroom, with in-progress photos of the framing and cement board below. Tap any photo to enlarge it, then swipe or use the arrow keys to browse.",
         1)
     for prop in ["description","og:description","twitter:description"]:
@@ -218,7 +219,10 @@ def apply_chelsea_bath_finished(s, title):
 
 def page(sl,title,ids):
     url=f'{BASE}/projects/{sl}/'; n=len(ids)
-    desc=(f'{n} photo{"s" if n>1 else ""} of a renovation {WHERE[sl]} by Trimoco LLC: {DESC[sl]}.' if sl in LOC else None) or f'{n} photo{"s" if n>1 else ""} of {title.lower()} by Trimoco LLC, a licensed general contractor serving Manhattan, Brooklyn, Queens, the Bronx and Long Island.'
+    if n==0 and sl in DESC and sl in WHERE:
+        d0=DESC[sl]; desc=d0[0].upper()+d0[1:]+f' by Trimoco LLC {WHERE[sl]}.'
+    else:
+        desc=(f'{n} photo{"s" if n>1 else ""} of a renovation {WHERE[sl]} by Trimoco LLC: {DESC[sl]}.' if sl in LOC else None) or f'{n} photo{"s" if n>1 else ""} of {title.lower()} by Trimoco LLC, a licensed general contractor serving Manhattan, Brooklyn, Queens, the Bronx and Long Island.'
     items=''.join(f'<figure class="m-0"><button type="button" class="pg-item" data-lb-index="{k}" aria-label="Enlarge photo {k+1} of {n}: {esc(PH[i]["alt"])}">{pic(PH[i]["file"],eager=k<3,alt=PH[i]["alt"])}</button><figcaption class="pg-cap">{esc(PH[i]["alt"])}</figcaption></figure>' for k,i in enumerate(ids))
     data=json.dumps([{'src':'/images/projects/'+PH[i]['file'],'alt':PH[i]['alt']} for i in ids])
     others=[g for g in GROUPS if g[0]!=sl and len(g[2])>1][:6]
@@ -226,13 +230,16 @@ def page(sl,title,ids):
     hero=(f'<section class="bg-dark-bg relative overflow-hidden py-[clamp(3.5rem,_7vw,_6rem)]" aria-label="Project header"><div class="container-site relative z-10">'
           f'<nav aria-label="Breadcrumb" class="flex items-center flex-wrap gap-x-2 gap-y-1 text-[0.8125rem] mb-6"><a href="/" class="text-text-on-dark-dim hover:text-accent-light no-underline">Home</a> {CHEV} <a href="/projects/" class="text-text-on-dark-dim hover:text-accent-light no-underline">Projects</a> {CHEV} <span aria-current="page" class="text-text-on-dark-muted">{esc(title)}</span></nav>'
           f'<span class="section-label section-label-dark">General Contractor</span><h1 class="text-[clamp(1.75rem,_4vw,_2.75rem)] font-bold text-text-on-dark leading-[1.15] mb-3">{esc(title)}</h1>'
-          f'<p class="flex items-center gap-1.5 text-sm text-text-on-dark-muted mb-4">{PIN} {LOC.get(sl,'New York')} · {n} photo{"s" if n>1 else ""}</p>'
+          f'<p class="flex items-center gap-1.5 text-sm text-text-on-dark-muted mb-4">{PIN} {LOC.get(sl,'New York')}{(f' · {n} photo' + ('s' if n>1 else '')) if n else ''}</p>'
           f'<p class="text-[1.0625rem] text-text-on-dark leading-[1.65] max-w-[60ch] mb-6">Photos from this Trimoco LLC project. Tap any photo to enlarge it, then swipe or use the arrow keys to browse.</p>'
           f'<div class="flex gap-3 flex-wrap"><button type="button" data-open-quote-modal class="btn-primary py-3 px-6 text-sm">Get a Free Estimate</button><a href="tel:+15167871045" class="btn-ghost py-3 px-5 text-sm">(516) 787-1045</a></div></div></section>')
     gal=(f'<section class="section-pad" aria-label="Project photos"><div class="container-site"><div class="pg-grid">{items}</div>'
          f'<div class="mt-10 flex gap-3 flex-wrap items-center"><button type="button" data-open-quote-modal class="btn-primary">Get a Free Estimate</button><a href="/projects/" class="btn-ghost">All projects</a></div>'
          + (f'<h2 class="text-[clamp(1.5rem,3vw,2rem)] font-bold mt-16 mb-6">More projects</h2><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">{more}</div>' if more else '')
          + f'</div></section><dialog id="lb" aria-label="Photo viewer"><span class="lb-count" aria-live="polite"></span><button type="button" class="lb-close" aria-label="Close photo viewer">&times;</button><div class="lb-stage"><img alt=""></div><button type="button" class="lb-prev" aria-label="Previous photo">&#8249;</button><button type="button" class="lb-next" aria-label="Next photo">&#8250;</button><p class="lb-info"></p></dialog><script type="application/json" id="lb-data">{data}</script>')
+    if n==0:
+        gal=re.sub(r'<dialog id="lb"[^>]*>.*?</dialog>','',gal,count=1,flags=re.S)
+        gal=re.sub(r'<script type="application/json" id="lb-data">.*?</script>','',gal,count=1,flags=re.S)
     s=shell[:hero_a]+hero+gal+shell[grid_b:]
     full=f'{esc(title)} | Project Photos | Trimoco LLC'
     s=re.sub(r'<title>[^<]*</title>',f'<title>{full}</title>',s,1)
@@ -240,7 +247,7 @@ def page(sl,title,ids):
     for prop in ['description','og:description','twitter:description']: s=re.sub(rf'<meta (property|name)="{prop}" content="[^"]*">',rf'<meta \1="{prop}" content="{esc(desc)}">',s)
     s=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="{url}">',s)
     s=re.sub(r'<meta property="og:url" content="[^"]*">',f'<meta property="og:url" content="{url}">',s)
-    og=BASE+'/images/projects/'+PH[ids[0]]['file']
+    og=(BASE+'/images/projects/'+PH[ids[0]]['file']) if ids else BASE+'/images/og-home.jpg'
     for prop in ['og:image','twitter:image']: s=re.sub(rf'<meta (property|name)="{prop}" content="[^"]*">',rf'<meta \1="{prop}" content="{og}">',s)
     def ld(m):
         d=json.loads(m.group(1))
@@ -379,3 +386,8 @@ for _f in glob.glob(OUT+'/**/*.html',recursive=True):
     _s=open(_f).read(); _s2,_n=_fix_dims(_s)
     if _n: open(_f,'w').write(_s2); _tot+=_n
 print('img dimension attrs corrected:',_tot)
+
+# Owner 2026-12-03: drop the taped-window radiator photo everywhere and
+# use a finished West Village kitchen for co-op/condo section images.
+n_html, n_json = apply_image_fixes_all()
+print('image fixes applied: html', n_html, 'json', n_json)

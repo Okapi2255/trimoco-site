@@ -410,14 +410,8 @@
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-radiator-cover/",
-  "description": "1 photo of a renovation in Chelsea, Manhattan by Trimoco LLC: a custom radiator cover and a new window sill.",
-  "photos": [
-   {
-    "file": "/images/projects/chelsea-custom-radiator-cover-window-sill.webp",
-    "thumb": "/images/projects/thumbs/chelsea-custom-radiator-cover-window-sill.webp",
-    "alt": "Cream-painted custom radiator cover and a new window sill, Chelsea, Manhattan"
-   }
-  ]
+  "description": "A custom radiator cover and a new window sill by Trimoco LLC in Chelsea, Manhattan.",
+  "photos": []
  },
  {
   "id": "chelsea-manhattan-double-closet-doors",

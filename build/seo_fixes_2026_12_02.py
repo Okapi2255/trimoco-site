@@ -9,6 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = ROOT + '/public'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from project_scopes import apply_scope, SCOPE as PROJECT_SCOPES, dedupe_projects_index
+from fix_images_2026_12_03 import apply_image_fixes, apply_all as apply_image_fixes_all
 BASE = 'https://www.trimoco.com'
 TODAY = '2026-12-02'
 LOG = {}
@@ -109,6 +110,7 @@ def add_footer_contact(s):
 def text_fixes(t, f):
     rel = '/' + os.path.relpath(f, PUB)
     t = add_footer_contact(t)
+    t = apply_image_fixes(t, rel)
     parts = rel.replace('\\','/').strip('/').split('/')
     if len(parts) >= 3 and parts[0] == 'projects' and parts[-1] == 'index.html' and parts[1] in PROJECT_SCOPES:
         t = apply_scope(t, parts[1])
@@ -375,6 +377,7 @@ def main():
         if t != o: wr(f, t)
     llms_fix()
     sitemap_fix()
+    apply_image_fixes_all()
     print(json.dumps(LOG, indent=1))
 if __name__ == '__main__':
     main()

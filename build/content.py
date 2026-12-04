@@ -124,8 +124,8 @@ SERVICES = [
   "title": "Co-op & Condo Renovation in Manhattan, NY | Trimoco LLC",
   "desc": "Manhattan co-op and condo renovations with alteration agreements, certificates of insurance and DOB permits handled. Free estimates: (516) 787-1045.",
   "lead": "Trimoco LLC renovates co-op and condo apartments across Manhattan, working inside your building's alteration rules from the first visit to the final walkthrough.",
-  "img": "/images/projects/drive_1iv0mlgPuuI4bk-placeholder",
-  "img_alt": "Renovated apartment kitchen with white cabinets, marble island, stainless steel appliances and pendant lights",
+  "img": "/images/projects/west-village-kitchen-cream-walnut-cabinets.webp",
+  "img_alt": "Finished West Village apartment kitchen with cream and walnut cabinets, veined marble counters and backsplash, a brass faucet, and a walnut peninsula, West Village, Manhattan",
   "benefits": [
    "Contractor package for your alteration agreement: scope, schedule and contractor information",
    "Certificates of insurance issued to your building's requirements",
