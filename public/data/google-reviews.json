@@ -6,6 +6,13 @@
   "reviewsUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ__8beJpkwokRkhfKdrDJYuM",
   "reviews": [
     {
+      "author": "Lee",
+      "rating": 5,
+      "text": "I had a wonderful experience working with Ackeme and the team at Trimoco Construction on my home renovation. From start to finish, they demonstrated professionalism, attention to detail, and a genuine commitment to delivering quality work. The transformation exceeded my expectations, and I really appreciated the care they put into the overall finish, workmanship, and finer details. They literally brought my vision to life. They take pride in what they do, and it truly shows in the results. I would absolutely recommend Trimoco Construction to anyone looking for quality renovation work. Thank you, Ackeme, for making the experience such a great one!",
+      "publishTime": "2026-11-26T17:02:34.635902101Z",
+      "relativePublishTimeDescription": "a week ago"
+    },
+    {
       "author": "Happy",
       "rating": 5,
       "text": "You cannot go wrong working with Ackeme and his team at Trimoco. The communication is excellent. They truly listen to you and do their best at executing your plan. I am in love with how my kitchen turned out and I have zero complaints. This was a 10/10 experience!",
@@ -31,13 +38,6 @@
       "rating": 5,
       "text": "Trimoco did a complete open-concept kitchen renovation for us, and my wife and I couldn't believe how much space we actually gained when the job was done. The entire project was handled efficiently with zero time wasted. My favorite part was the tile work he is truly a master of his craft. I highly recommend Trimoco for any home renovations or repairs!",
       "publishTime": "2026-11-08T23:07:42.959655292Z",
-      "relativePublishTimeDescription": "3 weeks ago"
-    },
-    {
-      "author": "Mark Rass",
-      "rating": 5,
-      "text": "Excellent construction work! The team did a fantastic job with the craftsmanship, finishing details, and overall quality. They were professional, punctual, and kept everything clean and organized. Very happy with the results and highly recommend their services!",
-      "publishTime": "2026-11-08T22:23:36.461343272Z",
       "relativePublishTimeDescription": "3 weeks ago"
     }
   ]
