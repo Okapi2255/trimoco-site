@@ -4,6 +4,7 @@ import os,re,json,html,sys
 from PIL import Image
 sys.path.insert(0,os.path.dirname(__file__))
 from case_studies_data import PROJECTS
+from project_scopes import dedupe_projects_index
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PUB=ROOT+'/public'; STAGE='/workspace/projects-preview-build/stage'
 BASE='https://www.trimoco.com'; esc=lambda t: html.escape(t,quote=True)
 TEMPLATE=open(PUB+'/projects/chelsea-manhattan-radiator-cover/index.html').read() if not os.path.exists(ROOT+'/build/_tpl.html') else open(ROOT+'/build/_tpl.html').read()
@@ -82,6 +83,7 @@ if __name__=='__main__':
         if any(f'/projects/{sl}/' in m.group(0) for sl in drop): s=s[:m.start()]+s[m.end():]
     ga=s.index('<div id="projects-grid"'); ge=s.index('>',ga)+1
     s=s[:ge]+' '+''.join(card(p,enc[p['slug']]) for p in PROJECTS)+s[ge:]
+    s=dedupe_projects_index(s)
     open(ix,'w').write(s)
     # sitemap
     sm=open(PUB+'/sitemap.xml').read()

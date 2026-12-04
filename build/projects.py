@@ -1,6 +1,8 @@
 # Project gallery pages + clickable project photos. Run after build.py.
-import re, os, json, html, glob
+import re, os, json, html, glob, sys
 from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from project_scopes import apply_scope, SCOPE as PROJECT_SCOPES, dedupe_projects_index
 ROOT='/workspace/trimoco-site'; SRC=ROOT+'/_orig/mirror'; OUT=ROOT+'/public'; BASE='https://www.trimoco.com'
 esc=lambda t: html.escape(t, quote=True)
 
@@ -249,11 +251,13 @@ def page(sl,title,ids):
     gallery_ld={"@context":"https://schema.org","@type":"ImageGallery","name":title,"url":url,"description":desc,"author":{"@id":BASE+"/#business"},**({"contentLocation":{"@type":"Place","name":PLACE.get(sl,""),"address":{"@type":"PostalAddress","addressLocality":LOCALITY.get(sl,"New York"),"addressRegion":"NY","addressCountry":"US"}}} if sl in LOC else {}),
                 "image":[{"@type":"ImageObject","contentUrl":BASE+'/images/projects/'+PH[i]['file'],"caption":PH[i]['alt']} for i in ids]}
     s=s.replace('</head>',CSS+'<script type="application/ld+json">'+json.dumps(gallery_ld,ensure_ascii=False)+'</script><script src="/js/gallery.js" defer></script></head>',1)
+    if sl in PROJECT_SCOPES:
+        s=apply_scope(s, sl)
     os.makedirs(f'{OUT}/projects/{sl}',exist_ok=True); open(f'{OUT}/projects/{sl}/index.html','w').write(s)
 
 for g in GROUPS: page(*g)
 bp=OUT+'/projects/chelsea-manhattan-bathroom-renovation/index.html'
-open(bp,'w').write(apply_chelsea_bath_finished(open(bp).read(), [g[1] for g in GROUPS if g[0]==CH_G][0]))
+open(bp,'w').write(apply_scope(apply_chelsea_bath_finished(open(bp).read(), [g[1] for g in GROUPS if g[0]==CH_G][0]), CH_G))
 import shutil
 for d in glob.glob(OUT+'/projects/*/'):
     if os.path.basename(d.rstrip('/')) not in {g[0] for g in GROUPS}: shutil.rmtree(d)  # old slugs are 301-redirected (render.yaml)
@@ -345,7 +349,7 @@ for rel,fn in PLACEMENTS:
     open(f,'w').write(s)
 
 # fix projects breadcrumb trailing slash
-p=OUT+'/projects/index.html'; s=open(p).read().replace('Years<br data-astro-cid-aid3sr62>Experience','Serving<br data-astro-cid-aid3sr62>Clients').replace('</head>','<style>'+HDRFIX+'</style></head>',1).replace('"item": "https://www.trimoco.com/projects"}','"item": "https://www.trimoco.com/projects/"}'); open(p,'w').write(s)
+p=OUT+'/projects/index.html'; s=open(p).read().replace('Years<br data-astro-cid-aid3sr62>Experience','Serving<br data-astro-cid-aid3sr62>Clients').replace('</head>','<style>'+HDRFIX+'</style></head>',1).replace('"item": "https://www.trimoco.com/projects"}','"item": "https://www.trimoco.com/projects/"}'); s=dedupe_projects_index(s); open(p,'w').write(s)
 
 # sitemap
 sm=open(OUT+'/sitemap.xml').read()

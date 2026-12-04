@@ -7,6 +7,8 @@ import re, os, sys, json, glob, html, subprocess, datetime
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUB = ROOT + '/public'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from project_scopes import apply_scope, SCOPE as PROJECT_SCOPES, dedupe_projects_index
 BASE = 'https://www.trimoco.com'
 TODAY = '2026-12-02'
 LOG = {}
@@ -107,6 +109,11 @@ def add_footer_contact(s):
 def text_fixes(t, f):
     rel = '/' + os.path.relpath(f, PUB)
     t = add_footer_contact(t)
+    parts = rel.replace('\\','/').strip('/').split('/')
+    if len(parts) >= 3 and parts[0] == 'projects' and parts[-1] == 'index.html' and parts[1] in PROJECT_SCOPES:
+        t = apply_scope(t, parts[1])
+    if rel.replace('\\','/').endswith('/projects/index.html') or rel.replace('\\','/') in ('/projects/index.html', 'projects/index.html'):
+        t = dedupe_projects_index(t)
     # ---- 6. one CTA label
     t = rex(t, r'Schedule a Free Inspection(?: in [A-Za-z ,\.]+?)?(\s*</button>)', r'Get a Free Estimate\1', 'CTA: "Schedule a Free Inspection" -> "Get a Free Estimate"')
     t = rex(t, r'(>\s*)Free Inspection(\s*</button>)', r'\1Get a Free Estimate\2', 'CTA: "Free Inspection" -> "Get a Free Estimate"')

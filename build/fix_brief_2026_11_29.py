@@ -6,6 +6,7 @@ import re, json, glob, os, html, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build'))
 import cost_guides_2026_11_29 as cost_guides
+from project_scopes import apply_scope, SCOPE as PROJECT_SCOPES, dedupe_projects_index
 import owner_round2_2026_11_29 as round2
 PUB = ROOT + '/public'
 BASE = 'https://www.trimoco.com'
@@ -622,6 +623,16 @@ def process(f):
     t2 = add_footer_contact(t)
     if t2 != t:
         t = t2; note(page, 'footer: Contact link added beside Guides')
+    if page.startswith('/projects/') and page != '/projects/':
+        slug = page.strip('/').split('/')[-1]
+        if slug in PROJECT_SCOPES:
+            t2 = apply_scope(t, slug)
+            if t2 != t:
+                t = t2; note(page, 'Scope of Work section from project photos')
+    if page in ('/projects/', '/projects/index.html'):
+        t2 = dedupe_projects_index(t)
+        if t2 != t:
+            t = t2; note(page, 'projects index: one tile per older project')
     if t != t0:
         open(f, 'w').write(t)
 
