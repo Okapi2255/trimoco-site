@@ -1,0 +1,17 @@
+// Cloudflare Workers config for trimoco.com (moved off Render on Dec 10, 2026).
+// Deploy: npx wrangler deploy   (GitHub Actions does this on every push to main).
+// Headers and redirects are generated from render.yaml: python3 scripts/cloudflare_config.py
+{
+  "name": "trimoco-site",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "www.trimoco.com", "custom_domain": true }],
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}

@@ -1,0 +1,366 @@
+{
+ "headers": [
+  [
+   "X-Content-Type-Options",
+   "nosniff"
+  ],
+  [
+   "X-Frame-Options",
+   "SAMEORIGIN"
+  ],
+  [
+   "Referrer-Policy",
+   "strict-origin-when-cross-origin"
+  ],
+  [
+   "Permissions-Policy",
+   "camera=(), microphone=(), geolocation=(), payment=()"
+  ],
+  [
+   "Strict-Transport-Security",
+   "max-age=31536000"
+  ]
+ ],
+ "redirects": [
+  {
+   "source": "/design",
+   "prefix": false,
+   "destination": "/designer/"
+  },
+  {
+   "source": "/design/",
+   "prefix": false,
+   "destination": "/designer/"
+  },
+  {
+   "source": "/design/",
+   "prefix": true,
+   "destination": "/designer/"
+  },
+  {
+   "source": "/blog",
+   "prefix": false,
+   "destination": "/"
+  },
+  {
+   "source": "/blog/",
+   "prefix": false,
+   "destination": "/"
+  },
+  {
+   "source": "/blog/",
+   "prefix": true,
+   "destination": "/"
+  },
+  {
+   "source": "/projects/kitchen-and-marble-bathroom-renovation/",
+   "prefix": true,
+   "destination": "/projects/west-village-marble-kitchen-bathroom-renovation/"
+  },
+  {
+   "source": "/projects/kitchen-and-marble-bathroom-renovation",
+   "prefix": false,
+   "destination": "/projects/west-village-marble-kitchen-bathroom-renovation/"
+  },
+  {
+   "source": "/projects/modern-kitchen-and-dining-renovation/",
+   "prefix": true,
+   "destination": "/projects/upper-west-side-west-end-avenue-kitchen-renovation/"
+  },
+  {
+   "source": "/projects/modern-kitchen-and-dining-renovation",
+   "prefix": false,
+   "destination": "/projects/upper-west-side-west-end-avenue-kitchen-renovation/"
+  },
+  {
+   "source": "/projects/complete-bathroom-renovation/",
+   "prefix": true,
+   "destination": "/projects/astoria-queens-bathroom-renovation/"
+  },
+  {
+   "source": "/projects/complete-bathroom-renovation",
+   "prefix": false,
+   "destination": "/projects/astoria-queens-bathroom-renovation/"
+  },
+  {
+   "source": "/projects/modern-bathroom-renovation/",
+   "prefix": true,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/modern-bathroom-renovation",
+   "prefix": false,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/bathroom-renovation-walk-in-shower/",
+   "prefix": true,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/bathroom-renovation-walk-in-shower",
+   "prefix": false,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/master-bathroom-tile-renovation/",
+   "prefix": true,
+   "destination": "/projects/90th-street-manhattan-bathroom-tile-renovation/"
+  },
+  {
+   "source": "/projects/master-bathroom-tile-renovation",
+   "prefix": false,
+   "destination": "/projects/90th-street-manhattan-bathroom-tile-renovation/"
+  },
+  {
+   "source": "/services/general-contractor/roofing/",
+   "prefix": true,
+   "destination": "/services/general-contractor/"
+  },
+  {
+   "source": "/services/general-contractor/roofing",
+   "prefix": false,
+   "destination": "/services/general-contractor/"
+  },
+  {
+   "source": "/roofing/",
+   "prefix": true,
+   "destination": "/services/general-contractor/"
+  },
+  {
+   "source": "/roofing",
+   "prefix": false,
+   "destination": "/services/general-contractor/"
+  },
+  {
+   "source": "/areas/east-hamptons-ny/",
+   "prefix": true,
+   "destination": "/areas/east-hampton/"
+  },
+  {
+   "source": "/areas/east-hamptons-ny",
+   "prefix": false,
+   "destination": "/areas/east-hampton/"
+  },
+  {
+   "source": "/areas/west-hamptons-ny/",
+   "prefix": true,
+   "destination": "/areas/westhampton/"
+  },
+  {
+   "source": "/areas/west-hamptons-ny",
+   "prefix": false,
+   "destination": "/areas/westhampton/"
+  },
+  {
+   "source": "/projects/kitchen-cabinetry-and-backsplash-installation/",
+   "prefix": true,
+   "destination": "/projects/chelsea-manhattan-kitchen-cabinetry-backsplash/"
+  },
+  {
+   "source": "/projects/kitchen-cabinetry-and-backsplash-installation",
+   "prefix": false,
+   "destination": "/projects/chelsea-manhattan-kitchen-cabinetry-backsplash/"
+  },
+  {
+   "source": "/projects/green-kitchen-cabinetry-installation/",
+   "prefix": true,
+   "destination": "/projects/chelsea-manhattan-green-kitchen-cabinetry/"
+  },
+  {
+   "source": "/projects/green-kitchen-cabinetry-installation",
+   "prefix": false,
+   "destination": "/projects/chelsea-manhattan-green-kitchen-cabinetry/"
+  },
+  {
+   "source": "/projects/blue-kitchen-remodel-custom-cabinetry/",
+   "prefix": true,
+   "destination": "/projects/manhattan-blue-kitchen-custom-cabinetry/"
+  },
+  {
+   "source": "/projects/blue-kitchen-remodel-custom-cabinetry",
+   "prefix": false,
+   "destination": "/projects/manhattan-blue-kitchen-custom-cabinetry/"
+  },
+  {
+   "source": "/projects/modern-kitchen-marble-waterfall-island/",
+   "prefix": true,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/modern-kitchen-marble-waterfall-island",
+   "prefix": false,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/modern-apartment-interior-renovation/",
+   "prefix": true,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/modern-apartment-interior-renovation",
+   "prefix": false,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/custom-drywall-and-built-in-shelving/",
+   "prefix": true,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/custom-drywall-and-built-in-shelving",
+   "prefix": false,
+   "destination": "/projects/soho-manhattan-bathroom-walk-in-shower/"
+  },
+  {
+   "source": "/projects/drywall-installation-and-framing/",
+   "prefix": true,
+   "destination": "/projects/chelsea-manhattan-bathroom-renovation/"
+  },
+  {
+   "source": "/projects/drywall-installation-and-framing",
+   "prefix": false,
+   "destination": "/projects/chelsea-manhattan-bathroom-renovation/"
+  },
+  {
+   "source": "/projects/custom-window-seat-with-built-in-radiator-cover/",
+   "prefix": true,
+   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+  },
+  {
+   "source": "/projects/custom-window-seat-with-built-in-radiator-cover",
+   "prefix": false,
+   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-window-seat-radiator-cover/",
+   "prefix": true,
+   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-window-seat-radiator-cover",
+   "prefix": false,
+   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+  },
+  {
+   "source": "/projects/garage-door-installation/",
+   "prefix": true,
+   "destination": "/projects/chelsea-manhattan-double-closet-doors/"
+  },
+  {
+   "source": "/projects/garage-door-installation",
+   "prefix": false,
+   "destination": "/projects/chelsea-manhattan-double-closet-doors/"
+  },
+  {
+   "source": "/projects/modern-kitchen-renovation/",
+   "prefix": true,
+   "destination": "/projects/43rd-street-manhattan-kitchen-renovation/"
+  },
+  {
+   "source": "/projects/modern-kitchen-renovation",
+   "prefix": false,
+   "destination": "/projects/43rd-street-manhattan-kitchen-renovation/"
+  },
+  {
+   "source": "/projects/hells-kitchen-manhattan-modern-kitchen-renovation/",
+   "prefix": true,
+   "destination": "/projects/43rd-street-manhattan-kitchen-renovation/"
+  },
+  {
+   "source": "/projects/hells-kitchen-manhattan-modern-kitchen-renovation",
+   "prefix": false,
+   "destination": "/projects/43rd-street-manhattan-kitchen-renovation/"
+  },
+  {
+   "source": "/projects/chelsea-penny-tile-shower-linear-drain/",
+   "prefix": true,
+   "destination": "/projects/chelsea-bathroom-and-terrace-renovation/"
+  },
+  {
+   "source": "/projects/chelsea-penny-tile-shower-linear-drain",
+   "prefix": false,
+   "destination": "/projects/chelsea-bathroom-and-terrace-renovation/"
+  },
+  {
+   "source": "/projects/contemporary-kitchen-renovation-with-custom-cabinetry/",
+   "prefix": true,
+   "destination": "/projects/upper-west-side-contemporary-kitchen-custom-cabinetry/"
+  },
+  {
+   "source": "/projects/contemporary-kitchen-renovation-with-custom-cabinetry",
+   "prefix": false,
+   "destination": "/projects/upper-west-side-contemporary-kitchen-custom-cabinetry/"
+  },
+  {
+   "source": "/projects/modern-kitchen-renovation-with-custom-cabinetry/",
+   "prefix": true,
+   "destination": "/projects/lindenhurst-ny-modern-kitchen-custom-cabinetry/"
+  },
+  {
+   "source": "/projects/modern-kitchen-renovation-with-custom-cabinetry",
+   "prefix": false,
+   "destination": "/projects/lindenhurst-ny-modern-kitchen-custom-cabinetry/"
+  },
+  {
+   "source": "/services/general-contractor/painting-and-plaster/",
+   "prefix": true,
+   "destination": "/services/general-contractor/interior-painting/"
+  },
+  {
+   "source": "/services/general-contractor/painting-and-plaster",
+   "prefix": false,
+   "destination": "/services/general-contractor/interior-painting/"
+  },
+  {
+   "source": "/request-estimate",
+   "prefix": false,
+   "destination": "/contact/"
+  },
+  {
+   "source": "/request-estimate/",
+   "prefix": false,
+   "destination": "/contact/"
+  },
+  {
+   "source": "/index.php",
+   "prefix": false,
+   "destination": "/"
+  },
+  {
+   "source": "/portfolio",
+   "prefix": false,
+   "destination": "/projects/"
+  },
+  {
+   "source": "/portfolio/",
+   "prefix": false,
+   "destination": "/projects/"
+  },
+  {
+   "source": "/portfolio/",
+   "prefix": true,
+   "destination": "/projects/"
+  },
+  {
+   "source": "/author/trimoco",
+   "prefix": false,
+   "destination": "/about/"
+  },
+  {
+   "source": "/author/trimoco/",
+   "prefix": false,
+   "destination": "/about/"
+  },
+  {
+   "source": "/services",
+   "prefix": false,
+   "destination": "/services/general-contractor/"
+  },
+  {
+   "source": "/services/",
+   "prefix": false,
+   "destination": "/services/general-contractor/"
+  }
+ ]
+}
