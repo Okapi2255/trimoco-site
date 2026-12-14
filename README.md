@@ -1,6 +1,6 @@
 # trimoco.com — static site
 
-Static rebuild of trimoco.com (Trimoco LLC, Lynbrook NY). Served by Cloudflare Workers (static assets, free plan) from `public/` since Dec 10, 2026 (moved off Render).
+Static rebuild of trimoco.com (Trimoco LLC, Farmingdale NY). Served by Cloudflare Workers (static assets, free plan) from `public/` since Dec 10, 2026 (moved off Render).
 
 - `public/` — the deployed site (no build step).
 - `build/build.py` + `build/content.py` — regenerate `public/` from the original-site mirror (`_orig/mirror`, kept off-repo).

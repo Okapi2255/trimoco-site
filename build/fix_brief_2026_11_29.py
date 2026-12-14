@@ -104,20 +104,20 @@ TITLES = {
  '/services/carpenter/': ('Carpentry, Cabinets & Millwork | Trimoco LLC',
        'Custom cabinet installation, trim and molding, built-ins, framing and drywall for NYC apartments and Long Island homes. Free estimates: (516) 787-1045.'),
  '/services/general-contractor/custom-home-construction/': ('Custom Homes & Ground-Up Builds | Trimoco LLC',
-       'Ground-up custom homes, additions and whole-home builds managed by Trimoco LLC of Lynbrook, NY, from permits to final inspection. Call (516) 787-1045.'),
+       'Ground-up custom homes, additions and whole-home builds managed by Trimoco LLC of Farmingdale, NY, from permits to final inspection. Call (516) 787-1045.'),
  '/services/general-contractor/co-op-condo-renovation/': ('Co-op & Condo Renovation in Manhattan | Trimoco LLC', None),
  '/areas/east-hampton/': ('East Hampton Kitchen & Bath Renovation | Trimoco LLC', None),
  '/areas/chelsea-manhattan/': ('Chelsea, Manhattan Apartment Renovation | Trimoco LLC', None),
- '/about/': ('About Trimoco LLC | Lynbrook, NY Renovation Contractor',
-       'Trimoco LLC was founded in 2021 by Ackeme Williams in Lynbrook, NY: a crew of 9 doing kitchens, bathrooms and gut renovations. NYC HIC #2114773-DCA.'),
+ '/about/': ('About Trimoco LLC | Farmingdale, NY Renovation Contractor',
+       'Trimoco LLC was founded in 2021 by Ackeme Williams in Farmingdale, NY: a crew of 9 doing kitchens, bathrooms and gut renovations. NYC HIC #2114773-DCA.'),
  '/contact/': ('Contact Trimoco LLC | Free Renovation Estimates',
-       'Call (516) 787-1045 or email info@trimoco.com for a free estimate. Trimoco LLC, 20 Concord St, Lynbrook, NY 11563. Mon to Sat 8 AM to 6 PM.'),
+       'Call (516) 787-1045 or email info@trimoco.com for a free estimate. Trimoco LLC, Farmingdale, NY 11735. Mon to Sat 8 AM to 6 PM.'),
  '/services/plumber/drain-repair-and-cleaning/': ('Drain Repair & Cleaning | Trimoco LLC', None),
  '/services/plumber/leak-detection-and-repair/': ('Leak Detection & Repair | Trimoco LLC', None),
  '/services/plumber/fixture-replacement/': ('Plumbing Fixture Replacement | Trimoco LLC', None),
  '/services/plumber/sink-and-faucet-installation/': ('Sink & Faucet Installation | Trimoco LLC', None),
  '/services/general-contractor/roofing/': ('Roofing | Trimoco LLC', None),
- '/terms/': ('Terms and Conditions | Trimoco LLC', 'Terms and conditions for using trimoco.com and requesting estimates from Trimoco LLC, a home improvement contractor in Lynbrook, NY.'),
+ '/terms/': ('Terms and Conditions | Trimoco LLC', 'Terms and conditions for using trimoco.com and requesting estimates from Trimoco LLC, a home improvement contractor in Farmingdale, NY.'),
  '/privacy/': ('Privacy Policy | Trimoco LLC', 'How Trimoco LLC collects, uses and protects the information you share through trimoco.com, our estimate form and text messages.'),
 }
 H1 = {
@@ -193,7 +193,7 @@ def make_og():
         y = H - 80 - len(lines) * (size + 10)
         for ln in lines:
             d.text((60, y), ln, font=f, fill=(255, 255, 255)); y += size + 10
-        d.text((60, H - 62), 'Trimoco LLC  ·  Lynbrook, NY  ·  (516) 787-1045', font=ImageFont.truetype(fr, 28), fill=(230, 225, 215))
+        d.text((60, H - 62), 'Trimoco LLC  ·  Farmingdale, NY  ·  (516) 787-1045', font=ImageFont.truetype(fr, 28), fill=(230, 225, 215))
         im.save(out, quality=84, optimize=True)
 
 NEUTRAL_ALT = {  # trade/service images: not confirmed as Trimoco jobs -> describe only what is visible
@@ -225,12 +225,12 @@ NEUTRAL_ALT = {  # trade/service images: not confirmed as Trimoco jobs -> descri
 
 # ---------------------------------------------------------------- shared snippets
 BOILER_OLD = [
- 'Trimoco LLC is a full-service general contractor based in Lynbrook, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. A licensed electrician is on staff. We serve Manhattan, Brooklyn, Queens, the Bronx, Long Island, and the Hamptons.',
- 'Trimoco LLC is a full-service general contractor based in Lynbrook, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. A licensed electrician is on staff. We serve Manhattan, Brooklyn, Queens, Long Island, and the Hamptons.',
- 'Trimoco LLC is a full-service general contractor based in Lynbrook, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. We serve Manhattan, Brooklyn, Queens, Long Island, and the Hamptons.',
- 'Trimoco LLC is a full-service general contractor based in Lynbrook, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. We serve Manhattan, Brooklyn, Queens, the Bronx, Long Island, and the Hamptons.',
+ 'Trimoco LLC is a full-service general contractor based in Farmingdale, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. A licensed electrician is on staff. We serve Manhattan, Brooklyn, Queens, the Bronx, Long Island, and the Hamptons.',
+ 'Trimoco LLC is a full-service general contractor based in Farmingdale, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. A licensed electrician is on staff. We serve Manhattan, Brooklyn, Queens, Long Island, and the Hamptons.',
+ 'Trimoco LLC is a full-service general contractor based in Farmingdale, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. We serve Manhattan, Brooklyn, Queens, Long Island, and the Hamptons.',
+ 'Trimoco LLC is a full-service general contractor based in Farmingdale, NY, specializing in kitchen and bathroom renovations, whole-home gut jobs, and all trades from electrical to roofing. We serve Manhattan, Brooklyn, Queens, the Bronx, Long Island, and the Hamptons.',
 ]
-BOILER_NEW = 'Trimoco LLC is a general contractor based in Lynbrook, NY, specializing in kitchen and bathroom renovations and whole-home gut jobs across Manhattan, Brooklyn, Queens, Long Island, and the Hamptons.'
+BOILER_NEW = 'Trimoco LLC is a general contractor based in Farmingdale, NY, specializing in kitchen and bathroom renovations and whole-home gut jobs across Manhattan, Brooklyn, Queens, Long Island, and the Hamptons.'
 BOILER_NEW_E = BOILER_NEW + ' A licensed electrician is on staff.'
 
 PERMITS_A = 'Yes. We file and manage permits and inspections. For co-ops and condos, we prepare the alteration agreement documents your board requires and provide a certificate of insurance.'

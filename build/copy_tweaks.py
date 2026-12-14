@@ -1,5 +1,5 @@
 # Optional copy tweaks, staged for owner approval. Drop this commit (or set a flag to False) to leave them out.
-ABOUT_HERO_LYNBROOK=True        # About hero: keep "serving Lynbrook, NY since 2021"
+ABOUT_HERO_LYNBROOK=False       # Dec 14, 2026: business base is Farmingdale, NY (city only); do not restore Lynbrook
 PROJECTS_H1_MANHATTAN=True      # /projects/ H1: "... Across Long Island" -> "... Across Manhattan & Long Island"
 def _edit(rel,fn):
     p=OUT+rel; s=open(p).read(); n=fn(s)
