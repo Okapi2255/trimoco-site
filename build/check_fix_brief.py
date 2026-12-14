@@ -76,7 +76,7 @@ for f in files:
             if 'LocalBusiness' in str(ty):
                 for k in ('name', 'telephone', 'address', 'url'):
                     if k not in x: bad.append((rel(f), 'LocalBusiness missing ' + k))
-                if x['telephone'] != '(516) 787-1045' or x['address'].get('streetAddress') != '20 Concord St': bad.append((rel(f), 'NAP mismatch'))
+                if x['telephone'] != '(516) 787-1045' or 'streetAddress' in x['address'] or x['address'].get('addressLocality') != 'Farmingdale' or x['address'].get('postalCode') != '11735': bad.append((rel(f), 'NAP mismatch'))
                 if x.get('foundingDate') != '2021' or x.get('founder', {}).get('name') != 'Ackeme Williams': bad.append((rel(f), 'founder/foundingDate'))
 R['jsonld_errors'] = bad; R['jsonld_types'] = dict(types); R['blocks_with_aggregateRating'] = agg
 # 5 claims
