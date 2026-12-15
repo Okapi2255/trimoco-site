@@ -23,7 +23,7 @@ def sections(c,key):
     plan=(f'<section class="section-pad" aria-labelledby="hp-heading"><div class="container-site grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start"><div class="reveal"><span class="section-label">Planning</span><h2 id="hp-heading" class="font-heading text-[clamp(1.75rem,_4vw,_2.5rem)] font-bold mb-3">{esc(c["plan_title"])}</h2><span class="accent-bar"></span>'
           f'<ol class="list-none m-0 p-0 mt-8 flex flex-col gap-6" role="list">{steps}</ol></div>'
           f'<div class="reveal" id="towns"><span class="section-label">Where we work</span><h2 class="font-heading text-[clamp(1.5rem,_3.5vw,_2rem)] font-bold mb-3">{esc(c["towns_title"])}</h2><span class="accent-bar"></span><div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8">{towns}</div>'
-          f'<div class="flex flex-col sm:flex-row gap-3 mt-8"><button type="button" data-open-quote-modal class="btn-primary justify-center">Get a Free Estimate</button><a href="tel:+15167871045" class="btn-ghost justify-center">Call (516) 787-1045</a></div></div></div></section> ')
+          f'<div class="flex flex-col sm:flex-row gap-3 mt-8"><button type="button" data-open-quote-modal class="btn-primary justify-center">Get a Free Estimate</button><a href="tel:+15167569139" class="btn-ghost justify-center">Call (516) 756-9139</a></div></div></div></section> ')
     gal=''
     for slug,label,loc in GALLERIES:
         g=GROUPS.get(slug)

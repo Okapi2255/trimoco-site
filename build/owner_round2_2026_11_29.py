@@ -38,7 +38,7 @@ TEXT = [  # (old, new) literal, applied to every HTML page and llms.txt
 JSON_TEXT = [(o, n.replace('&amp;', '&')) for o, n in TEXT if '<' not in o]  # same edits inside JSON-LD strings
 
 HOME_META = ('Residential and commercial renovations in NYC and Long Island: kitchens, baths and full guts. '
-             'NYC-licensed (#2114773-DCA), insured. (516) 787-1045.')
+             'NYC-licensed (#2114773-DCA), insured. (516) 756-9139.')
 
 # Communities chips on area pages (own neighborhoods only; no self/borough item)
 COMMUNITIES = {
@@ -68,7 +68,7 @@ def N(q, a): return ('new', q, a)
 
 FAQ_PLAN = {
     '/': [K('Do you serve my area?'),
-          N('Do you take on commercial projects?', 'Yes. We do residential and commercial work, from apartment and house renovations to commercial spaces and ground-up construction. Call (516) 787-1045 to talk through your project.'),
+          N('Do you take on commercial projects?', 'Yes. We do residential and commercial work, from apartment and house renovations to commercial spaces and ground-up construction. Call (516) 756-9139 to talk through your project.'),
           E(SMALL, None, 'Yes. We take on projects of all sizes, from small repairs to full gut renovations and ground-up construction, for homes and businesses. Contact us to discuss your project.'),
           N('How fast will I hear back?', 'We respond within 1 hour, Monday to Saturday, 8:00 AM to 6:00 PM. Estimates are free and start with a visit to the site.')],
     '/services/general-contractor/': [

@@ -148,8 +148,8 @@ def text_fixes(t, f):
     t = rep(t, "Stop by, call, or book online — we're always nearby when you need us.", "Call or request an estimate online", 'Find Us line')
     t = rex(t, r'Serving\s*<span class="capitalize">Long Island</span>\s*by appointment', 'Call or request an estimate online', 'Contact page: removed "by appointment" office wording')
     # ---- 4. phone links (Roger's tel:+19172397075 link is a different number and is not touched)
-    t = rep(t, 'href="tel:(516) 787-1045"', 'href="tel:+15167871045"', 'Phone links normalised to tel:+15167871045')
-    t = rep(t, '"telephone": "(516) 787-1045"', '"telephone": "+15167871045"', 'Schema telephone in E.164')
+    t = rep(t, 'href="tel:(516) 756-9139"', 'href="tel:+15167569139"', 'Phone links normalised to tel:+15167569139')
+    t = rep(t, '"telephone": "(516) 756-9139"', '"telephone": "+15167569139"', 'Schema telephone in E.164')
     # ---- 12. location wording (Manhattan first; Long Island + Hamptons stay as service areas)
     t = rep(t, 'Kitchen & Bathroom Renovation | Long Island & NYC | Trimoco', 'Kitchen & Bathroom Renovation | Manhattan, NYC & Long Island | Trimoco', 'Location: home title')
     t = rep(t, 'Residential and commercial renovations in NYC and Long Island: kitchens, baths and full guts.',
@@ -178,7 +178,7 @@ def text_fixes(t, f):
     t = rep(t, 'General Contractor for NYC & Long Island | Trimoco LLC', 'General Contractor in Manhattan, NYC & Long Island | Trimoco LLC', 'Location: general contractor title')
     t = rep(t, 'Renovation Guides for NYC and Long Island', 'Renovation Guides for Manhattan, NYC and Long Island', 'Location: guides title')
     t = rep(t, 'Practical guides for NYC and Long Island renovations', 'Practical guides for Manhattan, NYC and Long Island renovations', 'Location: guides H1')
-    t = rep(t, 'in NYC and Long Island. Free estimates: (516) 787-1045.', 'in Manhattan, NYC and Long Island. Free estimates: (516) 787-1045.', 'Location: plumber meta description')
+    t = rep(t, 'in NYC and Long Island. Free estimates: (516) 756-9139.', 'in Manhattan, NYC and Long Island. Free estimates: (516) 756-9139.', 'Location: plumber meta description')
     t = rep(t, 'across New York City and Long Island since 2021', 'across Manhattan, New York City and Long Island since 2021', 'Location: Chelsea page sentence')
     return t
 

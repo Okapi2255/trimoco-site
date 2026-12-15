@@ -94,24 +94,24 @@ for p in PROJECTS:
 # ---------------------------------------------------------------- titles / descriptions
 TITLES = {
  '/': ('Kitchen & Bathroom Renovation | Long Island & NYC | Trimoco',
-       'Kitchen, bath and full-gut renovations for NYC apartments and Long Island homes. NYC-licensed (#2114773-DCA), insured. Free estimates: (516) 787-1045.'),
+       'Kitchen, bath and full-gut renovations for NYC apartments and Long Island homes. NYC-licensed (#2114773-DCA), insured. Free estimates: (516) 756-9139.'),
  '/services/general-contractor/': ('General Contractor for NYC & Long Island | Trimoco LLC',
-       'Kitchen, bathroom, gut and co-op renovations in Manhattan, Brooklyn, Queens, Long Island and the Hamptons. NYC HIC #2114773-DCA. Call (516) 787-1045.'),
+       'Kitchen, bathroom, gut and co-op renovations in Manhattan, Brooklyn, Queens, Long Island and the Hamptons. NYC HIC #2114773-DCA. Call (516) 756-9139.'),
  '/services/electrician/': ('Electrical Work for Renovations | Trimoco LLC',
-       'Wiring, panel upgrades and lighting for kitchen, bath and gut renovations in NYC and Long Island, with a licensed electrician on staff. (516) 787-1045.'),
+       'Wiring, panel upgrades and lighting for kitchen, bath and gut renovations in NYC and Long Island, with a licensed electrician on staff. (516) 756-9139.'),
  '/services/plumber/': ('Plumbing for Renovations | Trimoco LLC',
-       'Plumbing installation, fixtures, sinks and faucets for kitchen, bathroom and gut renovations in NYC and Long Island. Free estimates: (516) 787-1045.'),
+       'Plumbing installation, fixtures, sinks and faucets for kitchen, bathroom and gut renovations in NYC and Long Island. Free estimates: (516) 756-9139.'),
  '/services/carpenter/': ('Carpentry, Cabinets & Millwork | Trimoco LLC',
-       'Custom cabinet installation, trim and molding, built-ins, framing and drywall for NYC apartments and Long Island homes. Free estimates: (516) 787-1045.'),
+       'Custom cabinet installation, trim and molding, built-ins, framing and drywall for NYC apartments and Long Island homes. Free estimates: (516) 756-9139.'),
  '/services/general-contractor/custom-home-construction/': ('Custom Homes & Ground-Up Builds | Trimoco LLC',
-       'Ground-up custom homes, additions and whole-home builds managed by Trimoco LLC of Farmingdale, NY, from permits to final inspection. Call (516) 787-1045.'),
+       'Ground-up custom homes, additions and whole-home builds managed by Trimoco LLC of Farmingdale, NY, from permits to final inspection. Call (516) 756-9139.'),
  '/services/general-contractor/co-op-condo-renovation/': ('Co-op & Condo Renovation in Manhattan | Trimoco LLC', None),
  '/areas/east-hampton/': ('East Hampton Kitchen & Bath Renovation | Trimoco LLC', None),
  '/areas/chelsea-manhattan/': ('Chelsea, Manhattan Apartment Renovation | Trimoco LLC', None),
  '/about/': ('About Trimoco LLC | Farmingdale, NY Renovation Contractor',
        'Trimoco LLC was founded in 2021 by Ackeme Williams in Farmingdale, NY: a crew of 9 doing kitchens, bathrooms and gut renovations. NYC HIC #2114773-DCA.'),
  '/contact/': ('Contact Trimoco LLC | Free Renovation Estimates',
-       'Call (516) 787-1045 or email info@trimoco.com for a free estimate. Trimoco LLC, Farmingdale, NY 11735. Mon to Sat 8 AM to 6 PM.'),
+       'Call (516) 756-9139 or email info@trimoco.com for a free estimate. Trimoco LLC, Farmingdale, NY 11735. Mon to Sat 8 AM to 6 PM.'),
  '/services/plumber/drain-repair-and-cleaning/': ('Drain Repair & Cleaning | Trimoco LLC', None),
  '/services/plumber/leak-detection-and-repair/': ('Leak Detection & Repair | Trimoco LLC', None),
  '/services/plumber/fixture-replacement/': ('Plumbing Fixture Replacement | Trimoco LLC', None),
@@ -193,7 +193,7 @@ def make_og():
         y = H - 80 - len(lines) * (size + 10)
         for ln in lines:
             d.text((60, y), ln, font=f, fill=(255, 255, 255)); y += size + 10
-        d.text((60, H - 62), 'Trimoco LLC  ·  Farmingdale, NY  ·  (516) 787-1045', font=ImageFont.truetype(fr, 28), fill=(230, 225, 215))
+        d.text((60, H - 62), 'Trimoco LLC  ·  Farmingdale, NY  ·  (516) 756-9139', font=ImageFont.truetype(fr, 28), fill=(230, 225, 215))
         im.save(out, quality=84, optimize=True)
 
 NEUTRAL_ALT = {  # trade/service images: not confirmed as Trimoco jobs -> describe only what is visible

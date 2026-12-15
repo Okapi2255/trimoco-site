@@ -232,7 +232,7 @@ def page(sl,title,ids):
           f'<span class="section-label section-label-dark">General Contractor</span><h1 class="text-[clamp(1.75rem,_4vw,_2.75rem)] font-bold text-text-on-dark leading-[1.15] mb-3">{esc(title)}</h1>'
           f'<p class="flex items-center gap-1.5 text-sm text-text-on-dark-muted mb-4">{PIN} {LOC.get(sl,'New York')}{(f' · {n} photo' + ('s' if n>1 else '')) if n else ''}</p>'
           f'<p class="text-[1.0625rem] text-text-on-dark leading-[1.65] max-w-[60ch] mb-6">Photos from this Trimoco LLC project. Tap any photo to enlarge it, then swipe or use the arrow keys to browse.</p>'
-          f'<div class="flex gap-3 flex-wrap"><button type="button" data-open-quote-modal class="btn-primary py-3 px-6 text-sm">Get a Free Estimate</button><a href="tel:+15167871045" class="btn-ghost py-3 px-5 text-sm">(516) 787-1045</a></div></div></section>')
+          f'<div class="flex gap-3 flex-wrap"><button type="button" data-open-quote-modal class="btn-primary py-3 px-6 text-sm">Get a Free Estimate</button><a href="tel:+15167569139" class="btn-ghost py-3 px-5 text-sm">(516) 756-9139</a></div></div></section>')
     gal=(f'<section class="section-pad" aria-label="Project photos"><div class="container-site"><div class="pg-grid">{items}</div>'
          f'<div class="mt-10 flex gap-3 flex-wrap items-center"><button type="button" data-open-quote-modal class="btn-primary">Get a Free Estimate</button><a href="/projects/" class="btn-ghost">All projects</a></div>'
          + (f'<h2 class="text-[clamp(1.5rem,3vw,2rem)] font-bold mt-16 mb-6">More projects</h2><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">{more}</div>' if more else '')

@@ -69,7 +69,7 @@ def area(s):
 
 # ---- drywall page upgrade
 DW_TITLE='Drywall Installation & Repair in Manhattan, NY | Trimoco LLC'
-DW_DESC='Drywall installation, framing, taping, finishing and repair for Manhattan apartments, Hamptons homes and NYC co-ops. Free estimates: (516) 787-1045.'
+DW_DESC='Drywall installation, framing, taping, finishing and repair for Manhattan apartments, Hamptons homes and NYC co-ops. Free estimates: (516) 756-9139.'
 DW_NAME='Drywall Installation, Framing and Repair'
 DW_LEAD='Trimoco LLC hangs, tapes, finishes and repairs drywall, and frames new walls, in Manhattan apartments and co-ops and in homes across the Hamptons, Brooklyn, Queens, the Bronx and Long Island.'
 DW_GUIDE={

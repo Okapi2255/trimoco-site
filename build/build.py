@@ -24,13 +24,13 @@ def trim_desc(d,limit=158):
 
 PAGE_META={
  '': ('Manhattan General Contractor & Renovations | Trimoco LLC',
-      'Kitchen, bathroom and gut renovations in Manhattan, the Hamptons, Brooklyn, Queens, the Bronx and Long Island. NYC licensed. Free estimates: (516) 787-1045.'),
- 'areas/manhattan-ny': ('Manhattan Contractor: Co-op & Condo Renovations | Trimoco LLC','Manhattan co-op, condo and brownstone renovations: kitchens, bathrooms, gut renovations. Alteration agreements and COIs handled. (516) 787-1045.'),
- 'areas/brooklyn-ny': (None,'Brooklyn brownstone, row house and co-op renovations: kitchens, bathrooms, plaster, trim and flooring. Free estimates: (516) 787-1045.'),
- 'areas/queens-ny': (None,'Kitchen, bathroom and whole-home renovations for Queens houses, co-ops and condos. Free estimates from Trimoco LLC: (516) 787-1045.'),
- 'areas/bronx-ny': (None,'Kitchen, bathroom, plaster and flooring renovations for Bronx co-ops, condos and homes. Free estimates from Trimoco LLC: (516) 787-1045.'),
- 'areas/long-island-ny': ('General Contractor in Long Island & Nassau County | Trimoco LLC','Farmingdale-based general contractor for Nassau County and Long Island: kitchens, bathrooms, gut renovations, roofing. Free estimates: (516) 787-1045.'),
- 'about': (None,'Trimoco LLC is a Farmingdale, NY general contractor serving Manhattan, Brooklyn, Queens, the Bronx and Long Island since 2021. Call (516) 787-1045.'),
+      'Kitchen, bathroom and gut renovations in Manhattan, the Hamptons, Brooklyn, Queens, the Bronx and Long Island. NYC licensed. Free estimates: (516) 756-9139.'),
+ 'areas/manhattan-ny': ('Manhattan Contractor: Co-op & Condo Renovations | Trimoco LLC','Manhattan co-op, condo and brownstone renovations: kitchens, bathrooms, gut renovations. Alteration agreements and COIs handled. (516) 756-9139.'),
+ 'areas/brooklyn-ny': (None,'Brooklyn brownstone, row house and co-op renovations: kitchens, bathrooms, plaster, trim and flooring. Free estimates: (516) 756-9139.'),
+ 'areas/queens-ny': (None,'Kitchen, bathroom and whole-home renovations for Queens houses, co-ops and condos. Free estimates from Trimoco LLC: (516) 756-9139.'),
+ 'areas/bronx-ny': (None,'Kitchen, bathroom, plaster and flooring renovations for Bronx co-ops, condos and homes. Free estimates from Trimoco LLC: (516) 756-9139.'),
+ 'areas/long-island-ny': ('General Contractor in Long Island & Nassau County | Trimoco LLC','Farmingdale-based general contractor for Nassau County and Long Island: kitchens, bathrooms, gut renovations, roofing. Free estimates: (516) 756-9139.'),
+ 'about': (None,'Trimoco LLC is a Farmingdale, NY general contractor serving Manhattan, Brooklyn, Queens, the Bronx and Long Island since 2021. Call (516) 756-9139.'),
  'projects': ('Renovation Projects in NYC & Long Island | Trimoco LLC',None),
 }
 NOINDEX={'thank-you','marketing-form','discount','review','blog'}
@@ -310,7 +310,7 @@ def make_404():
           '<div class="flex gap-3 flex-wrap justify-center mb-8"><a href="/" class="btn-primary">Home</a>'
           '<a href="/services/general-contractor/" class="btn-ghost">Services</a><a href="/areas/manhattan-ny/" class="btn-ghost">Manhattan</a>'
           '<a href="/projects/" class="btn-ghost">Projects</a><a href="/contact/" class="btn-ghost">Contact</a></div>'
-          '<p class="text-base">Or call <a href="tel:+15167871045" class="text-accent font-semibold">(516) 787-1045</a></p></div></section>')
+          '<p class="text-base">Or call <a href="tel:+15167569139" class="text-accent font-semibold">(516) 756-9139</a></p></div></section>')
     h=h[:a]+body+h[b:]
     h=re.sub(r'<title>[^<]*</title>','<title>Page Not Found | Trimoco LLC</title>',h,count=1)
     h=re.sub(r'<link rel="canonical" href="[^"]*">','',h)
