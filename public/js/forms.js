@@ -5,7 +5,7 @@
 (function () {
   var TO = "info@trimoco.com";
   // Exact opt-in wording shown next to the SMS checkbox; stored with every submission as the consent record.
-  var SMS_DISCLOSURE = "Optional: text me about my estimate at the number above. Message and data rates may apply. Reply STOP to opt out. See our Privacy Policy (https://www.trimoco.com/privacy/).";
+  var SMS_DISCLOSURE = "Optional: text me about my estimate at the number above. Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to opt out. See our Privacy Policy (https://www.trimoco.com/privacy/) and Terms (https://www.trimoco.com/terms/).";
   var ENDPOINT = "https://formsubmit.co/ajax/" + TO; // TODO(owner): swap for Web3Forms/Formspree key if preferred
   function mailto(a, source) {
     var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\n\n" + (a.message || "") + "\n\n(" + source + ", " + location.href + ")";
