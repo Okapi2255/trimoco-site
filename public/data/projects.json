@@ -3,6 +3,9 @@
   "id": "west-village-marble-kitchen-bathroom-renovation",
   "title": "West Village, Manhattan: Marble Kitchen and Bathroom Renovation",
   "neighborhood": "West Village, Manhattan",
+  "area": "manhattan-ny",
+  "areas": ["manhattan-ny"],
+  "services": ["kitchen-renovation", "bathroom-renovation", "tile-installation", "custom-cabinet-installation", "flooring-installation", "interior-painting", "residential-remodeling", "co-op-condo-renovation", "sink-and-faucet-installation", "bathroom-lighting-installation", "kitchen-lighting-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/west-village-marble-kitchen-bathroom-renovation/",
@@ -74,6 +77,9 @@
   "id": "upper-west-side-west-end-avenue-kitchen-renovation",
   "title": "Upper West Side, Manhattan: White Kitchen Renovation on West End Avenue",
   "neighborhood": "Upper West Side, Manhattan",
+  "area": "manhattan-ny",
+  "areas": ["manhattan-ny"],
+  "services": ["kitchen-renovation", "custom-cabinet-installation", "co-op-condo-renovation", "kitchen-lighting-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/upper-west-side-west-end-avenue-kitchen-renovation/",
@@ -100,6 +106,9 @@
   "id": "chelsea-manhattan-kitchen-cabinetry-backsplash",
   "title": "Chelsea, Manhattan: Kitchen Cabinetry and Backsplash Installation",
   "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": ["chelsea-manhattan", "manhattan-ny"],
+  "services": ["kitchen-renovation", "custom-cabinet-installation", "tile-installation", "co-op-condo-renovation", "sink-and-faucet-installation", "kitchen-lighting-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-kitchen-cabinetry-backsplash/",
@@ -141,6 +150,9 @@
   "id": "chelsea-manhattan-green-kitchen-cabinetry",
   "title": "Chelsea, Manhattan: Custom Kitchen Cabinetry Installation (Green Cabinets)",
   "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": ["chelsea-manhattan", "manhattan-ny"],
+  "services": ["kitchen-renovation", "custom-cabinet-installation", "co-op-condo-renovation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-green-kitchen-cabinetry/",
@@ -172,6 +184,9 @@
   "id": "manhattan-blue-kitchen-custom-cabinetry",
   "title": "Manhattan: Modern Kitchen Remodel with Custom Cabinetry (Blue Cabinets)",
   "neighborhood": "Manhattan, NY",
+  "area": "chelsea-manhattan",
+  "areas": ["chelsea-manhattan", "manhattan-ny"],
+  "services": ["kitchen-renovation", "custom-cabinet-installation", "tile-installation", "co-op-condo-renovation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/manhattan-blue-kitchen-custom-cabinetry/",
@@ -198,6 +213,9 @@
   "id": "soho-manhattan-bathroom-walk-in-shower",
   "title": "SoHo, Manhattan: Apartment Renovation on Wooster Street",
   "neighborhood": "SoHo, Manhattan",
+  "area": "manhattan-ny",
+  "areas": ["manhattan-ny"],
+  "services": ["bathroom-renovation", "kitchen-renovation", "tile-installation", "custom-cabinet-installation", "built-in-shelving-installation", "flooring-installation", "drywall-and-framing", "electrical-wiring-installation", "residential-remodeling", "co-op-condo-renovation", "sink-and-faucet-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/soho-manhattan-bathroom-walk-in-shower/",
@@ -279,6 +297,9 @@
   "id": "90th-street-manhattan-bathroom-tile-renovation",
   "title": "90th Street, Manhattan: Master Bathroom Tile Renovation",
   "neighborhood": "90th Street, Manhattan",
+  "area": "manhattan-ny",
+  "areas": ["manhattan-ny"],
+  "services": ["bathroom-renovation", "tile-installation", "bathroom-lighting-installation", "sink-and-faucet-installation", "fixture-replacement", "co-op-condo-renovation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/90th-street-manhattan-bathroom-tile-renovation/",
@@ -335,6 +356,9 @@
   "id": "astoria-queens-bathroom-renovation",
   "title": "Astoria, Queens: Complete Bathroom Renovation",
   "neighborhood": "Astoria, Queens",
+  "area": "queens-ny",
+  "areas": ["queens-ny"],
+  "services": ["bathroom-renovation", "tile-installation", "bathroom-lighting-installation", "sink-and-faucet-installation", "fixture-replacement"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential",
   "url": "/projects/astoria-queens-bathroom-renovation/",
@@ -361,6 +385,9 @@
   "id": "chelsea-manhattan-bathroom-renovation",
   "title": "Chelsea, Manhattan: Bathroom Renovation (Framing and Cement Board)",
   "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": ["chelsea-manhattan", "manhattan-ny"],
+  "services": ["bathroom-renovation", "tile-installation", "full-gut-renovation", "drywall-and-framing", "fixture-replacement", "co-op-condo-renovation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-bathroom-renovation/",
@@ -407,6 +434,9 @@
   "id": "chelsea-manhattan-radiator-cover",
   "title": "Chelsea, Manhattan: Custom Radiator Cover and New Window Sill",
   "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": ["chelsea-manhattan", "manhattan-ny"],
+  "services": ["trim-and-molding-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-radiator-cover/",
@@ -417,6 +447,9 @@
   "id": "chelsea-manhattan-double-closet-doors",
   "title": "Chelsea, Manhattan: Double Closet Door Installation",
   "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": ["chelsea-manhattan", "manhattan-ny"],
+  "services": ["trim-and-molding-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/chelsea-manhattan-double-closet-doors/",
@@ -433,6 +466,9 @@
   "id": "upper-west-side-contemporary-kitchen-custom-cabinetry",
   "title": "Upper West Side, Manhattan: Contemporary Kitchen with Custom Cabinetry",
   "neighborhood": "Upper West Side, Manhattan",
+  "area": "manhattan-ny",
+  "areas": ["manhattan-ny"],
+  "services": ["kitchen-renovation", "custom-cabinet-installation", "flooring-installation", "drywall-and-framing", "interior-demolition", "kitchen-lighting-installation", "residential-remodeling", "co-op-condo-renovation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential apartment",
   "url": "/projects/upper-west-side-contemporary-kitchen-custom-cabinetry/",
@@ -449,6 +485,9 @@
   "id": "lindenhurst-ny-modern-kitchen-custom-cabinetry",
   "title": "Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry",
   "neighborhood": "Lindenhurst, NY",
+  "area": "long-island-ny",
+  "areas": ["long-island-ny"],
+  "services": ["kitchen-renovation", "custom-cabinet-installation", "tile-installation", "flooring-installation", "kitchen-lighting-installation", "sink-and-faucet-installation"],
   "location_status": "owner-confirmed 2026-11-02; reconfirm (fix brief 2026-11-29 OPEN QUESTION 1)",
   "type": "residential",
   "url": "/projects/lindenhurst-ny-modern-kitchen-custom-cabinetry/",
@@ -465,5 +504,203 @@
     "alt": "White shaker kitchen with a quartz island, stainless steel appliances, black hardware, subway tile backsplash and a wood-look tile floor, Lindenhurst, NY"
    }
   ]
+ },
+ {
+  "id": "chelsea-flatiron-kitchen-and-bathroom-renovation",
+  "title": "Chelsea / Flatiron, Manhattan: Kitchen and Bathroom Renovation",
+  "neighborhood": "Chelsea / Flatiron, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "kitchen-renovation",
+   "bathroom-renovation",
+   "tile-installation",
+   "custom-cabinet-installation",
+   "co-op-condo-renovation"
+  ],
+  "url": "/projects/chelsea-flatiron-kitchen-and-bathroom-renovation/",
+  "question_for_ackeme": null
+ },
+ {
+  "id": "chelsea-two-tone-kitchen-marble-bath-skylight-room",
+  "title": "Chelsea, Manhattan: Two-Tone Kitchen, Marble Bath and Skylight Room",
+  "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "kitchen-renovation",
+   "bathroom-renovation",
+   "tile-installation",
+   "custom-cabinet-installation",
+   "built-in-shelving-installation",
+   "residential-remodeling",
+   "co-op-condo-renovation"
+  ],
+  "url": "/projects/chelsea-two-tone-kitchen-marble-bath-skylight-room/",
+  "question_for_ackeme": null
+ },
+ {
+  "id": "chelsea-bathroom-gut-renovation",
+  "title": "Chelsea, Manhattan: Bathroom Gut Renovation with Basketweave Marble Floor",
+  "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "bathroom-renovation",
+   "tile-installation",
+   "full-gut-renovation",
+   "interior-demolition",
+   "co-op-condo-renovation"
+  ],
+  "url": "/projects/chelsea-bathroom-gut-renovation/",
+  "question_for_ackeme": null
+ },
+ {
+  "id": "chelsea-bathroom-and-terrace-renovation",
+  "title": "Chelsea, Manhattan: Herringbone Bathroom, Steel Doors and Terrace Work",
+  "neighborhood": "Chelsea, Manhattan",
+  "area": "chelsea-manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "bathroom-renovation",
+   "tile-installation",
+   "plumbing-installation",
+   "drain-repair-and-cleaning",
+   "full-gut-renovation",
+   "interior-demolition",
+   "drywall-and-framing",
+   "fixture-replacement",
+   "co-op-condo-renovation"
+  ],
+  "url": "/projects/chelsea-bathroom-and-terrace-renovation/",
+  "question_for_ackeme": null
+ },
+ {
+  "id": "midtown-bathroom-and-kitchen-renovation",
+  "title": "Midtown, Manhattan: Marble-Look Shower with Blue Mosaic Floor and Kitchen",
+  "neighborhood": "Midtown, Manhattan",
+  "area": "manhattan-ny",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "bathroom-renovation",
+   "kitchen-renovation",
+   "tile-installation",
+   "full-gut-renovation",
+   "interior-demolition",
+   "fixture-replacement",
+   "co-op-condo-renovation"
+  ],
+  "url": "/projects/midtown-bathroom-and-kitchen-renovation/",
+  "question_for_ackeme": null
+ },
+ {
+  "id": "43rd-street-manhattan-kitchen-renovation",
+  "title": "43rd Street, Manhattan: Kitchen Renovation",
+  "neighborhood": "43rd Street, Manhattan",
+  "area": "manhattan-ny",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "kitchen-renovation",
+   "custom-cabinet-installation",
+   "tile-installation",
+   "plumbing-installation",
+   "sink-and-faucet-installation",
+   "kitchen-lighting-installation"
+  ],
+  "url": "/projects/43rd-street-manhattan-kitchen-renovation/",
+  "question_for_ackeme": "43rd Street is Manhattan. The copy does not name the neighborhood."
+ },
+ {
+  "id": "manhattan-marble-look-bathroom-renovation",
+  "title": "Manhattan: Marble-Look Bathroom Renovation",
+  "neighborhood": "Manhattan",
+  "area": "manhattan-ny",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "bathroom-renovation",
+   "tile-installation",
+   "fixture-replacement"
+  ],
+  "url": "/projects/manhattan-marble-look-bathroom-renovation/",
+  "question_for_ackeme": "The copy says Manhattan and does not name a neighborhood."
+ },
+ {
+  "id": "long-island-white-kitchen-waterfall-island",
+  "title": "Long Island, NY: White Kitchen with Waterfall Island",
+  "neighborhood": "Long Island, NY",
+  "area": "long-island-ny",
+  "areas": [
+   "long-island-ny"
+  ],
+  "services": [
+   "kitchen-renovation",
+   "custom-cabinet-installation",
+   "trim-and-molding-installation",
+   "kitchen-lighting-installation",
+   "flooring-installation"
+  ],
+  "url": "/projects/long-island-white-kitchen-waterfall-island/",
+  "question_for_ackeme": "The copy says Long Island and does not name a town."
+ },
+ {
+  "id": "long-island-interior-painting",
+  "title": "Long Island, NY: Interior Painting and Trim",
+  "neighborhood": "Long Island, NY",
+  "area": "long-island-ny",
+  "areas": [
+   "long-island-ny"
+  ],
+  "services": [
+   "interior-painting",
+   "trim-and-molding-installation"
+  ],
+  "url": "/projects/long-island-interior-painting/",
+  "question_for_ackeme": "The copy says Long Island and does not name a town."
+ },
+ {
+  "id": "hamptons-basement-finish",
+  "title": "Hamptons, NY: Full Basement Finish",
+  "neighborhood": "Hamptons, NY",
+  "area": "hamptons",
+  "areas": [
+   "hamptons"
+  ],
+  "services": [
+   "residential-remodeling",
+   "drywall-and-framing",
+   "flooring-installation"
+  ],
+  "url": "/projects/hamptons-basement-finish/",
+  "question_for_ackeme": "The copy says Hamptons, NY and does not name East Hampton, Westhampton, or another town."
+ },
+ {
+  "id": "kitchen-cabinet-painting-navy",
+  "title": "Kitchen Cabinet Painting: Cream Cabinets to Deep Navy",
+  "neighborhood": null,
+  "area": null,
+  "areas": [],
+  "services": [
+   "interior-painting"
+  ],
+  "url": "/projects/kitchen-cabinet-painting-navy/",
+  "question_for_ackeme": "No town is given for the navy cabinet painting."
  }
 ]
