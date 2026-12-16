@@ -8,6 +8,9 @@
   "workers_dev": false,
   "routes": [{ "pattern": "www.trimoco.com", "custom_domain": true }],
   "preview_urls": false,
+  // Workers Builds runs `npx wrangler preview` on branches other than main.
+  // The block can be empty; production deploy still uses the settings above.
+  "previews": {},
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",

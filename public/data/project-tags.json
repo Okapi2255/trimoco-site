@@ -1,0 +1,572 @@
+[
+ {
+  "slug": "west-village-marble-kitchen-bathroom-renovation",
+  "title": "West Village, Manhattan: Marble Kitchen and Bathroom Renovation",
+  "location": "West Village, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Custom Cabinet Installation",
+   "Flooring Installation",
+   "Interior Painting",
+   "Residential Remodeling",
+   "Co-op & Condo Renovation",
+   "Sink & Faucet Installation",
+   "Bathroom Lighting",
+   "Kitchen Lighting"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/flooring-installation/",
+   "/services/general-contractor/interior-painting/",
+   "/services/general-contractor/residential-remodeling/",
+   "/services/general-contractor/co-op-condo-renovation/",
+   "/services/plumber/sink-and-faucet-installation/",
+   "/services/electrician/bathroom-lighting-installation/",
+   "/services/electrician/kitchen-lighting-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "soho-manhattan-bathroom-walk-in-shower",
+  "title": "SoHo, Manhattan: Apartment Renovation on Wooster Street",
+  "location": "SoHo, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Kitchen Renovation",
+   "Tile Installation",
+   "Custom Cabinet Installation",
+   "Built-in Shelving",
+   "Flooring Installation",
+   "Drywall & Framing",
+   "Electrical Wiring",
+   "Residential Remodeling",
+   "Co-op & Condo Renovation",
+   "Sink & Faucet Installation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/carpenter/built-in-shelving-installation/",
+   "/services/general-contractor/flooring-installation/",
+   "/services/carpenter/drywall-and-framing/",
+   "/services/electrician/electrical-wiring-installation/",
+   "/services/general-contractor/residential-remodeling/",
+   "/services/general-contractor/co-op-condo-renovation/",
+   "/services/plumber/sink-and-faucet-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "upper-west-side-west-end-avenue-kitchen-renovation",
+  "title": "Upper West Side, Manhattan: White Kitchen Renovation on West End Avenue",
+  "location": "Upper West Side, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Co-op & Condo Renovation",
+   "Kitchen Lighting"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/co-op-condo-renovation/",
+   "/services/electrician/kitchen-lighting-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "upper-west-side-contemporary-kitchen-custom-cabinetry",
+  "title": "Upper West Side, Manhattan: Kitchen, Living Area and Staircase Renovation",
+  "location": "Upper West Side, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Flooring Installation",
+   "Drywall & Framing",
+   "Interior Demolition",
+   "Kitchen Lighting",
+   "Residential Remodeling",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/flooring-installation/",
+   "/services/carpenter/drywall-and-framing/",
+   "/services/carpenter/interior-demolition/",
+   "/services/electrician/kitchen-lighting-installation/",
+   "/services/general-contractor/residential-remodeling/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "90th-street-manhattan-bathroom-tile-renovation",
+  "title": "90th Street, Manhattan: Master Bathroom Tile Renovation",
+  "location": "90th Street, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Bathroom Lighting",
+   "Sink & Faucet Installation",
+   "Fixture Replacement",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/electrician/bathroom-lighting-installation/",
+   "/services/plumber/sink-and-faucet-installation/",
+   "/services/plumber/fixture-replacement/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": "90th Street is Manhattan. The copy does not say Upper East Side or Upper West Side."
+ },
+ {
+  "slug": "chelsea-manhattan-kitchen-cabinetry-backsplash",
+  "title": "Chelsea, Manhattan: Kitchen Cabinetry and Backsplash Installation",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Tile Installation",
+   "Co-op & Condo Renovation",
+   "Sink & Faucet Installation",
+   "Kitchen Lighting"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/general-contractor/co-op-condo-renovation/",
+   "/services/plumber/sink-and-faucet-installation/",
+   "/services/electrician/kitchen-lighting-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-manhattan-green-kitchen-cabinetry",
+  "title": "Chelsea, Manhattan: Custom Kitchen Cabinetry Installation (Green Cabinets)",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "manhattan-blue-kitchen-custom-cabinetry",
+  "title": "Chelsea, Manhattan: Blue Flat-Panel Kitchen with Marble Counters",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Tile Installation",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": "The live project page and case study place this kitchen in Chelsea. The older projects.json neighborhood still says Manhattan, NY."
+ },
+ {
+  "slug": "chelsea-flatiron-kitchen-and-bathroom-renovation",
+  "title": "Chelsea / Flatiron, Manhattan: Kitchen and Bathroom Renovation",
+  "location": "Chelsea / Flatiron, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Custom Cabinet Installation",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-two-tone-kitchen-marble-bath-skylight-room",
+  "title": "Chelsea, Manhattan: Two-Tone Kitchen, Marble Bath and Skylight Room",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Custom Cabinet Installation",
+   "Built-in Shelving",
+   "Residential Remodeling",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/carpenter/built-in-shelving-installation/",
+   "/services/general-contractor/residential-remodeling/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-manhattan-bathroom-renovation",
+  "title": "Chelsea, Manhattan: Bathroom Renovation (Framing and Cement Board)",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Full Gut Renovation",
+   "Drywall & Framing",
+   "Fixture Replacement",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/general-contractor/full-gut-renovation/",
+   "/services/carpenter/drywall-and-framing/",
+   "/services/plumber/fixture-replacement/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-bathroom-gut-renovation",
+  "title": "Chelsea, Manhattan: Bathroom Gut Renovation with Basketweave Marble Floor",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Full Gut Renovation",
+   "Interior Demolition",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/general-contractor/full-gut-renovation/",
+   "/services/carpenter/interior-demolition/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-bathroom-and-terrace-renovation",
+  "title": "Chelsea, Manhattan: Herringbone Bathroom, Steel Doors and Terrace Work",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Plumbing Installation",
+   "Drain Repair",
+   "Full Gut Renovation",
+   "Interior Demolition",
+   "Drywall & Framing",
+   "Fixture Replacement",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/plumber/plumbing-installation/",
+   "/services/plumber/drain-repair-and-cleaning/",
+   "/services/general-contractor/full-gut-renovation/",
+   "/services/carpenter/interior-demolition/",
+   "/services/carpenter/drywall-and-framing/",
+   "/services/plumber/fixture-replacement/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-manhattan-double-closet-doors",
+  "title": "Chelsea, Manhattan: Double Closet Door Installation",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Trim & Molding"
+  ],
+  "service_paths": [
+   "/services/carpenter/trim-and-molding-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "chelsea-manhattan-radiator-cover",
+  "title": "Chelsea, Manhattan: Custom Radiator Cover and New Window Sill",
+  "location": "Chelsea, Manhattan",
+  "areas": [
+   "chelsea-manhattan",
+   "manhattan-ny"
+  ],
+  "services": [
+   "Trim & Molding"
+  ],
+  "service_paths": [
+   "/services/carpenter/trim-and-molding-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "midtown-bathroom-and-kitchen-renovation",
+  "title": "Midtown, Manhattan: Marble-Look Shower with Blue Mosaic Floor and Kitchen",
+  "location": "Midtown, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Kitchen Renovation",
+   "Tile Installation",
+   "Full Gut Renovation",
+   "Interior Demolition",
+   "Fixture Replacement",
+   "Co-op & Condo Renovation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/general-contractor/full-gut-renovation/",
+   "/services/carpenter/interior-demolition/",
+   "/services/plumber/fixture-replacement/",
+   "/services/general-contractor/co-op-condo-renovation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "43rd-street-manhattan-kitchen-renovation",
+  "title": "43rd Street, Manhattan: Kitchen Renovation",
+  "location": "43rd Street, Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Tile Installation",
+   "Plumbing Installation",
+   "Sink & Faucet Installation",
+   "Kitchen Lighting"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/plumber/plumbing-installation/",
+   "/services/plumber/sink-and-faucet-installation/",
+   "/services/electrician/kitchen-lighting-installation/"
+  ],
+  "question_for_ackeme": "43rd Street is Manhattan. The copy does not name the neighborhood."
+ },
+ {
+  "slug": "manhattan-marble-look-bathroom-renovation",
+  "title": "Manhattan: Marble-Look Bathroom Renovation",
+  "location": "Manhattan",
+  "areas": [
+   "manhattan-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Fixture Replacement"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/plumber/fixture-replacement/"
+  ],
+  "question_for_ackeme": "The copy says Manhattan and does not name a neighborhood."
+ },
+ {
+  "slug": "astoria-queens-bathroom-renovation",
+  "title": "Astoria, Queens: Complete Bathroom Renovation",
+  "location": "Astoria, Queens",
+  "areas": [
+   "queens-ny"
+  ],
+  "services": [
+   "Bathroom Renovation",
+   "Tile Installation",
+   "Bathroom Lighting",
+   "Sink & Faucet Installation",
+   "Fixture Replacement"
+  ],
+  "service_paths": [
+   "/services/general-contractor/bathroom-renovation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/electrician/bathroom-lighting-installation/",
+   "/services/plumber/sink-and-faucet-installation/",
+   "/services/plumber/fixture-replacement/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "lindenhurst-ny-modern-kitchen-custom-cabinetry",
+  "title": "Lindenhurst, NY: Modern Kitchen Renovation with Custom Cabinetry",
+  "location": "Lindenhurst, NY",
+  "areas": [
+   "long-island-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Tile Installation",
+   "Flooring Installation",
+   "Kitchen Lighting",
+   "Sink & Faucet Installation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/general-contractor/tile-installation/",
+   "/services/general-contractor/flooring-installation/",
+   "/services/electrician/kitchen-lighting-installation/",
+   "/services/plumber/sink-and-faucet-installation/"
+  ],
+  "question_for_ackeme": null
+ },
+ {
+  "slug": "long-island-white-kitchen-waterfall-island",
+  "title": "Long Island, NY: White Kitchen with Waterfall Island",
+  "location": "Long Island, NY",
+  "areas": [
+   "long-island-ny"
+  ],
+  "services": [
+   "Kitchen Renovation",
+   "Custom Cabinet Installation",
+   "Trim & Molding",
+   "Kitchen Lighting",
+   "Flooring Installation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/kitchen-renovation/",
+   "/services/carpenter/custom-cabinet-installation/",
+   "/services/carpenter/trim-and-molding-installation/",
+   "/services/electrician/kitchen-lighting-installation/",
+   "/services/general-contractor/flooring-installation/"
+  ],
+  "question_for_ackeme": "The copy says Long Island and does not name a town."
+ },
+ {
+  "slug": "long-island-interior-painting",
+  "title": "Long Island, NY: Interior Painting and Trim",
+  "location": "Long Island, NY",
+  "areas": [
+   "long-island-ny"
+  ],
+  "services": [
+   "Interior Painting",
+   "Trim & Molding"
+  ],
+  "service_paths": [
+   "/services/general-contractor/interior-painting/",
+   "/services/carpenter/trim-and-molding-installation/"
+  ],
+  "question_for_ackeme": "The copy says Long Island and does not name a town."
+ },
+ {
+  "slug": "hamptons-basement-finish",
+  "title": "Hamptons, NY: Full Basement Finish",
+  "location": "Hamptons, NY",
+  "areas": [
+   "hamptons"
+  ],
+  "services": [
+   "Residential Remodeling",
+   "Drywall & Framing",
+   "Flooring Installation"
+  ],
+  "service_paths": [
+   "/services/general-contractor/residential-remodeling/",
+   "/services/carpenter/drywall-and-framing/",
+   "/services/general-contractor/flooring-installation/"
+  ],
+  "question_for_ackeme": "The copy says Hamptons, NY and does not name East Hampton, Westhampton, or another town."
+ },
+ {
+  "slug": "kitchen-cabinet-painting-navy",
+  "title": "Kitchen Cabinet Painting: Cream Cabinets to Deep Navy",
+  "location": null,
+  "areas": [],
+  "services": [
+   "Interior Painting"
+  ],
+  "service_paths": [
+   "/services/general-contractor/interior-painting/"
+  ],
+  "question_for_ackeme": "No town is given for the navy cabinet painting."
+ }
+]
