@@ -5,7 +5,7 @@
 (function () {
   var TO = "info@trimoco.com";
   // Exact opt-in wording shown next to the combined call/text consent checkbox; stored with every submission as the consent record.
-  var SMS_DISCLOSURE = "Optional: Yes, Trimoco Construction can call or text me at the number above about my estimate. I understand calls may come from Trimoco's AI assistant or other automated technology, that this isn't a condition of any purchase, and that I can opt out anytime. Msg frequency varies; msg & data rates may apply. Reply HELP for help, STOP to opt out. See our Privacy Policy (https://www.trimoco.com/privacy/) and Terms (https://www.trimoco.com/terms/).";
+  var SMS_DISCLOSURE = "Optional: Yes, Trimoco LLC can call or text me at the number above about my estimate. I understand calls may come from Trimoco's AI assistant or other automated technology, that this isn't a condition of any purchase, and that I can opt out anytime. Msg frequency varies; msg & data rates may apply. Reply HELP for help, STOP to opt out. See our Privacy Policy (https://www.trimoco.com/privacy/) and Terms (https://www.trimoco.com/terms/).";
   var ENDPOINT = "https://formsubmit.co/ajax/" + TO; // TODO(owner): swap for Web3Forms/Formspree key if preferred
   function mailto(a, source) {
     var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\n\n" + (a.message || "") + "\n\n(" + source + ", " + location.href + ")";
