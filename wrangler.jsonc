@@ -8,6 +8,9 @@
   "workers_dev": false,
   "routes": [{ "pattern": "www.trimoco.com", "custom_domain": true }],
   "preview_urls": false,
+  // Required by `npx wrangler preview`, which Workers Builds runs on non-main branches.
+  // Empty on purpose: assets and routes stay at the top level, and preview URLs stay off.
+  "previews": {},
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
