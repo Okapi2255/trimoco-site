@@ -4,6 +4,8 @@
 (function () {
   var TO = "rogerinny@gmail.com";
   var ENDPOINT = "https://formsubmit.co/ajax/" + TO;
+  // Same submit-as-consent record as the sitewide quote forms. Not shown as an extra field.
+  var CONTACT_DISCLOSURE = "By submitting, you agree Trimoco Construction may contact you about your project by phone, text and email, including with automated or AI-assisted calls. Consent is not a condition of purchase. Message and data rates may apply. Privacy Policy: https://www.trimoco.com/privacy/ Terms: https://www.trimoco.com/terms/";
 
   var phoneRe = /(?:ext(?:ension)?\.?|x|#)\s*(\d*)\s*$/i;
 
@@ -144,6 +146,10 @@
         phone: e164(String(data.get("phone") || "")) || String(data.get("phone") || ""),
         message: String(data.get("message") || ""),
         consent: String(data.get("consent") || ""),
+        contact_consent: "yes",
+        call_consent: "yes",
+        sms_consent: "yes",
+        contact_consent_disclosure: CONTACT_DISCLOSURE,
         page: location.href,
         source: "Design page form"
       };

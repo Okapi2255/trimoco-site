@@ -4,11 +4,11 @@
    If the send fails, the visitor's email app opens with the details filled in. */
 (function () {
   var TO = "info@trimoco.com";
-  // Exact opt-in wording shown next to the call consent checkbox (checked by default); stored with every submission as the consent record.
-  var SMS_DISCLOSURE = "Optional: Yes, Trimoco LLC can call me at the number above about my estimate. I understand calls may come from Trimoco's AI assistant or other automated technology, that this isn't a condition of any purchase, and that I can opt out anytime. See our Privacy Policy (https://www.trimoco.com/privacy/) and Terms (https://www.trimoco.com/terms/).";
+  // Submit-as-consent wording shown above the submit button. Stored with every lead email as the consent record. There is no checkbox.
+  var CONTACT_DISCLOSURE = "By submitting, you agree Trimoco Construction may contact you about your project by phone, text and email, including with automated or AI-assisted calls. Consent is not a condition of purchase. Message and data rates may apply. Privacy Policy: https://www.trimoco.com/privacy/ Terms: https://www.trimoco.com/terms/";
   var ENDPOINT = "https://formsubmit.co/ajax/" + TO; // TODO(owner): swap for Web3Forms/Formspree key if preferred
   function mailto(a, source) {
-    var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\n\n" + (a.message || "") + "\n\n(" + source + ", " + location.href + ")";
+    var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\n\n" + (a.message || "") + "\n\nContact consent: yes\n" + CONTACT_DISCLOSURE + "\n\n(" + source + ", " + location.href + ")";
     location.href = "mailto:" + TO + "?subject=" + encodeURIComponent("Quote request - trimoco.com") + "&body=" + encodeURIComponent(body);
   }
   window.trimocoSubmit = async function (answers, source) {
@@ -24,11 +24,12 @@
           name: a.name || "", phone: a.phone || "", email: a.email || "", message: a.message || "",
           project_type: a.project_type || "", building_type: a.building_type || "", timeline: a.timeline || "",
           terms_consent: a.consent === "yes" ? "yes" : "no",
-          // Text-message consent was removed from the site; always recorded as no.
-          sms_consent: "no",
-          call_consent: a.sms_consent === "yes" ? "yes" : "no",
+          // Phone, text, and email consent is given by submitting the form.
+          sms_consent: "yes",
+          call_consent: "yes",
+          contact_consent: "yes",
           sms_consent_timestamp: new Date().toISOString(),
-          sms_consent_disclosure: SMS_DISCLOSURE,
+          sms_consent_disclosure: CONTACT_DISCLOSURE,
           page: location.href, source: source
         })
       });
