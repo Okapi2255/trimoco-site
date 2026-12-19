@@ -225,32 +225,32 @@
   {
    "source": "/projects/custom-window-seat-with-built-in-radiator-cover/",
    "prefix": true,
-   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   },
   {
    "source": "/projects/custom-window-seat-with-built-in-radiator-cover",
    "prefix": false,
-   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   },
   {
    "source": "/projects/chelsea-manhattan-window-seat-radiator-cover/",
    "prefix": true,
-   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   },
   {
    "source": "/projects/chelsea-manhattan-window-seat-radiator-cover",
    "prefix": false,
-   "destination": "/projects/chelsea-manhattan-radiator-cover/"
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   },
   {
    "source": "/projects/garage-door-installation/",
    "prefix": true,
-   "destination": "/projects/chelsea-manhattan-double-closet-doors/"
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   },
   {
    "source": "/projects/garage-door-installation",
    "prefix": false,
-   "destination": "/projects/chelsea-manhattan-double-closet-doors/"
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   },
   {
    "source": "/projects/modern-kitchen-renovation/",
@@ -361,6 +361,36 @@
    "source": "/services/",
    "prefix": false,
    "destination": "/services/general-contractor/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-radiator-cover/",
+   "prefix": false,
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-radiator-cover",
+   "prefix": false,
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-radiator-cover/",
+   "prefix": true,
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-double-closet-doors/",
+   "prefix": false,
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-double-closet-doors",
+   "prefix": false,
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
+  },
+  {
+   "source": "/projects/chelsea-manhattan-double-closet-doors/",
+   "prefix": true,
+   "destination": "/projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/"
   }
  ]
 }

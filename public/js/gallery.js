@@ -1,6 +1,6 @@
 (()=>{const d=document.getElementById('lb'),data=JSON.parse(document.getElementById('lb-data').textContent);if(!d)return;
 const img=d.querySelector('img'),info=d.querySelector('.lb-info'),cnt=d.querySelector('.lb-count');let i=0,opener=null,x0=null,sw=0;
-const show=n=>{i=(n+data.length)%data.length;img.src=data[i].src;img.alt=data[i].alt;info.textContent=data[i].alt;cnt.textContent=(i+1)+' / '+data.length;
+const show=n=>{i=(n+data.length)%data.length;img.src=data[i].src;img.alt=data[i].alt;img.onload=()=>{if(img.naturalWidth){img.setAttribute('width',img.naturalWidth);img.setAttribute('height',img.naturalHeight);}};info.textContent=data[i].alt;cnt.textContent=(i+1)+' / '+data.length;
  const nx=new Image();nx.src=data[(i+1)%data.length].src;const multi=data.length>1;d.querySelector('.lb-prev').hidden=!multi;d.querySelector('.lb-next').hidden=!multi;};
 document.querySelectorAll('[data-lb-index]').forEach(b=>b.addEventListener('click',()=>{opener=b;show(+b.dataset.lbIndex);d.showModal();document.documentElement.style.overflow='hidden';}));
 d.querySelector('.lb-close').onclick=()=>d.close();d.querySelector('.lb-prev').onclick=()=>show(i-1);d.querySelector('.lb-next').onclick=()=>show(i+1);
