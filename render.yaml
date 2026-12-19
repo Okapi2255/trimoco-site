@@ -57,12 +57,12 @@ services:
       - {type: redirect, source: /projects/custom-drywall-and-built-in-shelving, destination: /projects/soho-manhattan-bathroom-walk-in-shower/}
       - {type: redirect, source: /projects/drywall-installation-and-framing/*, destination: /projects/chelsea-manhattan-bathroom-renovation/}
       - {type: redirect, source: /projects/drywall-installation-and-framing, destination: /projects/chelsea-manhattan-bathroom-renovation/}
-      - {type: redirect, source: /projects/custom-window-seat-with-built-in-radiator-cover/*, destination: /projects/chelsea-manhattan-radiator-cover/}
-      - {type: redirect, source: /projects/custom-window-seat-with-built-in-radiator-cover, destination: /projects/chelsea-manhattan-radiator-cover/}
-      - {type: redirect, source: /projects/chelsea-manhattan-window-seat-radiator-cover/*, destination: /projects/chelsea-manhattan-radiator-cover/}
-      - {type: redirect, source: /projects/chelsea-manhattan-window-seat-radiator-cover, destination: /projects/chelsea-manhattan-radiator-cover/}
-      - {type: redirect, source: /projects/garage-door-installation/*, destination: /projects/chelsea-manhattan-double-closet-doors/}
-      - {type: redirect, source: /projects/garage-door-installation, destination: /projects/chelsea-manhattan-double-closet-doors/}
+      - {type: redirect, source: /projects/custom-window-seat-with-built-in-radiator-cover/*, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/custom-window-seat-with-built-in-radiator-cover, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-window-seat-radiator-cover/*, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-window-seat-radiator-cover, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/garage-door-installation/*, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/garage-door-installation, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
       - {type: redirect, source: /projects/modern-kitchen-renovation/*, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
       - {type: redirect, source: /projects/modern-kitchen-renovation, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
       - {type: redirect, source: /projects/hells-kitchen-manhattan-modern-kitchen-renovation/*, destination: /projects/43rd-street-manhattan-kitchen-renovation/}
@@ -85,3 +85,9 @@ services:
       - {type: redirect, source: /author/trimoco/, destination: /about/}
       - {type: redirect, source: /services, destination: /services/general-contractor/}
       - {type: redirect, source: /services/, destination: /services/general-contractor/}
+      - {type: redirect, source: /projects/chelsea-manhattan-radiator-cover/, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-radiator-cover, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-radiator-cover/*, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-double-closet-doors/, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-double-closet-doors, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
+      - {type: redirect, source: /projects/chelsea-manhattan-double-closet-doors/*, destination: /projects/chelsea-apartment-carpentry-radiator-cover-closet-doors/}
