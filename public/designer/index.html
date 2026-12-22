@@ -989,14 +989,30 @@ const googlePlaceId = "ChIJ__8beJpkwokRkhfKdrDJYuM";
 
     if (!valid) return;
 
-    // Hide form, show success
-    form.hidden = true;
-    if (success) success.hidden = false;
-
+    let sent = false;
     try {
-      await window.trimocoSubmit({name,phone,email,message,consent:String(data.get('consent') ?? ''),sms_consent:String(data.get('sms_consent') ?? '')},"Chat widget");
+      sent = await window.trimocoSubmit({name,phone,email,message,consent:String(data.get('consent') ?? ''),sms_consent:String(data.get('sms_consent') ?? '')},"Chat widget");
     } catch {
-      // Success UI already shown; submission is best-effort
+      sent = false;
+    }
+    const chatErrorId = 'chat-submit-error';
+    let chatError = document.getElementById(chatErrorId);
+    if (sent) {
+      form.hidden = true;
+      if (success) success.hidden = false;
+      if (chatError) chatError.hidden = true;
+    } else {
+      form.hidden = false;
+      if (success) success.hidden = true;
+      if (!chatError) {
+        chatError = document.createElement('p');
+        chatError.id = chatErrorId;
+        chatError.setAttribute('role', 'alert');
+        chatError.className = 'chat-success-body';
+        chatError.innerHTML = 'Something went wrong sending this message. Please try again, or email <a href="mailto:info@trimoco.com">info@trimoco.com</a>.';
+        form.parentNode?.insertBefore(chatError, form.nextSibling);
+      }
+      chatError.hidden = false;
     }
   });
 

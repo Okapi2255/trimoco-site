@@ -6,4 +6,3 @@
 - [ ] Confirm "Workmanship Guaranteed", "50+ projects", "Since 2021", hours (Mon–Fri 9–5, Sat 9–2).
 - [ ] Project photos: real city/neighborhood for each (all currently captioned "Lynbrook, NY"); a roofing photo.
 - [ ] Social/profile links for schema sameAs: Google Business Profile, Facebook, Instagram, Houzz, Yelp.
-- [ ] Form: first real submission sends a one-time FormSubmit activation email to info@trimoco.com — click Activate.
