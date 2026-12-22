@@ -70,7 +70,7 @@
   }
 
   function mailto(a, source) {
-    var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\n\n" + (a.message || "") + "\n\nContact consent: yes\n" + CONTACT_DISCLOSURE + "\n\n(" + source + ", " + location.href + ")";
+    var body = "Name: " + (a.name || "") + "\nPhone: " + (a.phone || "") + "\nEmail: " + (a.email || "") + "\n\n" + (a.message || "") + "\n\nContact consent: yes\n" + CONTACT_DISCLOSURE + "\n\n(" + source + ", " + location.href + ")";
     location.href = "mailto:" + TO + "?subject=" + encodeURIComponent("Quote request - trimoco.com") + "&body=" + encodeURIComponent(body);
   }
   window.trimocoSubmit = async function (answers, source) {
