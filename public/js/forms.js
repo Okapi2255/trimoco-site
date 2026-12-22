@@ -84,6 +84,13 @@
     }
     if (ok) {
       if (window.gtag) gtag("event", "generate_lead", { source: source });
+      if (typeof gtag === "function") {
+        gtag("event", "conversion", {
+          send_to: "AW-18069341813/tUQ7COnevtIdEPWMkahD",
+          value: 1.0,
+          currency: "USD"
+        });
+      }
       return true;
     }
     mailto(a, source);

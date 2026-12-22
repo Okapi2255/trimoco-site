@@ -2,7 +2,7 @@
 GA_ID='G-E33S347W19'
 GA_SNIPPET=('<script async src="https://www.googletagmanager.com/gtag/js?id='+GA_ID+'"></script>'
             '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}'
-            "gtag('js',new Date());gtag('config','"+GA_ID+"');</script>")
+            "gtag('js',new Date());gtag('config','"+GA_ID+"');gtag('config','AW-18069341813');</script>")
 _n=0
 for _f in glob.glob(OUT+'/**/*.html',recursive=True):
     _s=open(_f).read()
