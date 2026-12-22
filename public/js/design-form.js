@@ -1,9 +1,11 @@
 /* Design-page estimate form. Posts to FormSubmit for the design lead inbox.
    Matches the site's existing FormSubmit field set. Does not use the sitewide
-   Trimoco forms.js endpoint. The recipient address is not shown on the page. */
+   Trimoco forms.js endpoint. The recipient address is not shown on the page.
+   Each send gives up after 10 seconds instead of hanging. */
 (function () {
   var TO = "rogerinny@gmail.com";
   var ENDPOINT = "https://formsubmit.co/ajax/" + TO;
+  var TIMEOUT_MS = 10000;
   // Same submit-as-consent record as the sitewide quote forms. Not shown as an extra field.
   var CONTACT_DISCLOSURE = "By submitting, you agree Trimoco Construction may contact you about your project by phone, text and email, including with automated or AI-assisted calls. Consent is not a condition of purchase. Message and data rates may apply. Privacy Policy: https://www.trimoco.com/privacy/ Terms: https://www.trimoco.com/terms/";
 
@@ -160,11 +162,14 @@
         if (label) submit.textContent = label;
       }
       var ok = false;
+      var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, TIMEOUT_MS) : null;
       try {
         var r = await fetch(ENDPOINT, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(payload)
+          body: JSON.stringify(payload),
+          signal: ctrl ? ctrl.signal : undefined
         });
         var d = await r.json().catch(function () { return {}; });
         ok = r.ok && String(d.success) !== "false";
@@ -172,6 +177,7 @@
       } catch (err) {
         ok = false;
       }
+      if (timer) clearTimeout(timer);
       if (ok) {
         form.hidden = true;
         if (heading) heading.hidden = true;

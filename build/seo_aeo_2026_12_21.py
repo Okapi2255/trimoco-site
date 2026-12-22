@@ -838,7 +838,7 @@ def patch_kitchen() -> None:
     html = path.read_text()
     if "Manhattan kitchen renovation cost ranges" in html:
         return
-    desc = "Kitchen renovation for Manhattan apartments, co-ops and condos, including cost ranges, co-op rules, timelines and board-aware planning. Free estimate."
+    desc = "NYC kitchen remodeling and renovation for Manhattan and Brooklyn apartments, co-ops and condos, including cost ranges, co-op rules, timelines and board-aware planning. Free estimate."
     html = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{desc}">', html, count=1)
     html = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{desc}">', html, count=1)
     html = re.sub(r'<meta name="twitter:description" content=".*?">', f'<meta name="twitter:description" content="{desc}">', html, count=1)
