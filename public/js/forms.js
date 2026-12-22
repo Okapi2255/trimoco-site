@@ -1,20 +1,14 @@
 /* Trimoco quote + chat form handler (no backend needed).
-   PROPOSED (preview only, Dec 21 2026): send leads through Web3Forms (free tier)
-   instead of FormSubmit. Until the Web3Forms access key is pasted in below, the
-   form keeps using FormSubmit exactly as before, so nothing changes by accident.
-   Each send gives up after 10 seconds instead of hanging, and if the new service
-   fails the form tries FormSubmit once before opening the visitor's email app. */
+   Sends leads through Web3Forms. Each send gives up after 10 seconds
+   instead of hanging. If Web3Forms fails, the visitor is offered email
+   to info@trimoco.com. */
 (function () {
   var TO = "info@trimoco.com";
   // Submit-as-consent wording shown above the submit button. Stored with every lead email as the consent record. There is no checkbox.
   var CONTACT_DISCLOSURE = "By submitting, you agree Trimoco Construction may contact you about your project by phone, text and email, including with automated or AI-assisted calls. Consent is not a condition of purchase. Message and data rates may apply. Privacy Policy: https://www.trimoco.com/privacy/ Terms: https://www.trimoco.com/terms/";
-  var FORMSUBMIT_ENDPOINT = "https://formsubmit.co/ajax/" + TO;
-  // Paste the Web3Forms access key for info@trimoco.com here (from web3forms.com).
-  // Leave as-is to keep the current FormSubmit behavior.
   var WEB3FORMS_KEY = "7eb9cf7b-ba3e-42b5-ae69-e199642f7e12";
   var WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
   var TIMEOUT_MS = 10000;
-  var useWeb3Forms = WEB3FORMS_KEY && WEB3FORMS_KEY.indexOf("PASTE_") !== 0;
 
   function postJSON(url, payload) {
     var ctrl = typeof AbortController === "function" ? new AbortController() : null;
@@ -51,14 +45,6 @@
     };
   }
 
-  function sendFormSubmit(a, source) {
-    var p = leadFields(a, source);
-    p._subject = "New " + source + " lead - trimoco.com";
-    p._template = "table";
-    p._captcha = "false";
-    return postJSON(FORMSUBMIT_ENDPOINT, p);
-  }
-
   function sendWeb3Forms(a, source) {
     var p = leadFields(a, source);
     p.access_key = WEB3FORMS_KEY;
@@ -75,13 +61,7 @@
   }
   window.trimocoSubmit = async function (answers, source) {
     var a = answers || {};
-    var ok = false;
-    if (useWeb3Forms) {
-      ok = await sendWeb3Forms(a, source);
-      if (!ok) ok = await sendFormSubmit(a, source); // backup if Web3Forms is down
-    } else {
-      ok = await sendFormSubmit(a, source);
-    }
+    var ok = await sendWeb3Forms(a, source);
     if (ok) {
       if (window.gtag) gtag("event", "generate_lead", { source: source });
       if (typeof gtag === "function") {

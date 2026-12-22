@@ -3,7 +3,7 @@ const B=process.env.BASE||'https://trimoco-site.onrender.com';
 const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
 const errs=[]; const ctx=await b.newContext({viewport:{width:1366,height:900}}); const pg=await ctx.newPage(); pg.on('pageerror',e=>errs.push(e.message));
 // block any real form send
-let posted=null; await ctx.route('**/formsubmit.co/**',r=>{posted=r.request().postData();r.fulfill({status:200,contentType:'application/json',body:'{"success":"true"}'})});
+let posted=null; await ctx.route('**/api.web3forms.com/**',r=>{posted=r.request().postData();r.fulfill({status:200,contentType:'application/json',body:'{"success":true}'})});
 await ctx.route('**/api.stonesystems.io/**',r=>{errs.push('stonesystems call '+r.request().url());r.abort()});
 await pg.goto(B+'/'); const a=pg.locator('a.proj-link').first(); const href=await a.getAttribute('href'); await a.scrollIntoViewIfNeeded(); await pg.waitForTimeout(600); await a.click(); await pg.waitForURL('**'+href); console.log('home photo ->',new URL(pg.url()).pathname);
 await pg.goto(B+'/projects/west-village-marble-kitchen-bathroom-renovation/');

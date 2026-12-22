@@ -709,14 +709,14 @@ def main():
     im = Image.open(PUB + '/images/projects/west-village-kitchen-herringbone-floor.webp'); im.save(PUB + '/images/hero-kitchen.webp', quality=82)
     for f in sorted(glob.glob(PUB + '/**/*.html', recursive=True)):
         process(f)
-    # forms.js: send all fields (still FormSubmit -> info@trimoco.com)
+    # forms.js: send all fields (leads go to info@trimoco.com)
     for js in [PUB + '/js/forms.js', ROOT + '/build/forms.js']:
         s = open(js).read()
         old = 'name: a.name || "", phone: a.phone || "", message: a.message || "",\n          consent: a.consent || "", page: location.href, source: source'
         new = ('name: a.name || "", phone: a.phone || "", email: a.email || "", message: a.message || "",\n'
                '          project_type: a.project_type || "", building_type: a.building_type || "", timeline: a.timeline || "",\n'
                '          consent: a.consent || "", sms_consent: a.sms_consent || "no", page: location.href, source: source')
-        if old in s: open(js, 'w').write(s.replace(old, new)); note('/js/forms.js', 'send optional fields + sms_consent (same FormSubmit endpoint)')
+        if old in s: open(js, 'w').write(s.replace(old, new)); note('/js/forms.js', 'send optional fields + sms_consent')
     # sitemap: drop noindexed pages
     sm = PUB + '/sitemap.xml'; s = open(sm).read(); s0 = s
     for p in NOINDEX:

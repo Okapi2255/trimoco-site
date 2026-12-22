@@ -1,10 +1,10 @@
-/* Design-page estimate form. Posts to FormSubmit for the design lead inbox.
-   Matches the site's existing FormSubmit field set. Does not use the sitewide
-   Trimoco forms.js endpoint. The recipient address is not shown on the page.
-   Each send gives up after 10 seconds instead of hanging. */
+/* Design-page estimate form. Posts to Web3Forms for the design lead inbox.
+   Does not use the sitewide Trimoco forms.js endpoint. The recipient address
+   is not shown on the page. Each send gives up after 10 seconds instead of
+   hanging. If Web3Forms fails, the form stays visible with a retry message. */
 (function () {
-  var TO = "rogerinny@gmail.com";
-  var ENDPOINT = "https://formsubmit.co/ajax/" + TO;
+  var WEB3FORMS_KEY = "7eb9cf7b-ba3e-42b5-ae69-e199642f7e12";
+  var WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
   var TIMEOUT_MS = 10000;
   // Same submit-as-consent record as the sitewide quote forms. Not shown as an extra field.
   var CONTACT_DISCLOSURE = "By submitting, you agree Trimoco Construction may contact you about your project by phone, text and email, including with automated or AI-assisted calls. Consent is not a condition of purchase. Message and data rates may apply. Privacy Policy: https://www.trimoco.com/privacy/ Terms: https://www.trimoco.com/terms/";
@@ -141,9 +141,10 @@
       var data = new FormData(form);
       if (String(data.get("bot-trap") || "").trim()) return;
       var payload = {
-        _subject: "New design page lead - trimoco.com",
-        _template: "table",
-        _captcha: "false",
+        access_key: WEB3FORMS_KEY,
+        subject: "New design page lead - trimoco.com",
+        from_name: "trimoco.com website",
+        botcheck: "",
         name: String(data.get("name") || ""),
         phone: e164(String(data.get("phone") || "")) || String(data.get("phone") || ""),
         message: String(data.get("message") || ""),
@@ -165,7 +166,7 @@
       var ctrl = typeof AbortController === "function" ? new AbortController() : null;
       var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, TIMEOUT_MS) : null;
       try {
-        var r = await fetch(ENDPOINT, {
+        var r = await fetch(WEB3FORMS_ENDPOINT, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
           body: JSON.stringify(payload),
