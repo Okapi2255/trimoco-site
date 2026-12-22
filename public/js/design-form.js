@@ -174,6 +174,13 @@
         var d = await r.json().catch(function () { return {}; });
         ok = r.ok && String(d.success) !== "false";
         if (ok && window.gtag) gtag("event", "generate_lead", { source: "Design page form" });
+        if (ok && typeof gtag === "function") {
+          gtag("event", "conversion", {
+            send_to: "AW-18069341813/tUQ7COnevtIdEPWMkahD",
+            value: 1.0,
+            currency: "USD"
+          });
+        }
       } catch (err) {
         ok = false;
       }
